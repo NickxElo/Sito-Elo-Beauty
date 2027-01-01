@@ -1,0 +1,8 @@
+Carica qui le foto (formato .jpg, nomi in minuscolo, esattamente come sotto).
+Pagina: hero.jpg, centro.jpg, dettaglio.jpg, consuelo.jpg, giada.jpg
+Galleria: galleria-1.jpg ... galleria-6.jpg
+Trattamenti: laser.jpg, viso.jpg, rigenerazione.jpg, corpo.jpg, silhouette.jpg, manicure.jpg,
+pedicure.jpg, rituali.jpg, laminazione-ciglia.jpg, laminazione-sopracciglia.jpg,
+extension.jpg, dermopigmentazione.jpg
+Consiglio: lato lungo circa 1600 pixel e peso sotto i 400 KB per foto.
+Usa solo foto tue o con licenza, e chiedi il consenso a chi è riconoscibile.
