@@ -150,7 +150,7 @@ const QUIZ_TERZA = {
   'DERMOPIGMENTAZIONE': { domanda: 'Hai già un trucco permanente?', risposte: ['No, è la prima volta', 'Sì, vorrei un ritocco', 'Vorrei prima una consulenza'] }
 };
   // Terza domanda diversa se nella seconda si sceglie "Pedicure"
-const TERZA_PEDICURE = { domanda: 'Di cosa hanno bisogno i tuoi piedi?', risposte: ['Cura estetica', 'Smalto', 'Pelle secca o ispessita', 'Vorrei un consiglio'] };
+const TERZA_PEDICURE = { domanda: 'Di cosa hanno bisogno i tuoi piedi?', risposte: ['Pedicure estetica con semipermanente', 'Pedicure curativa con semipermanente', 'Benessere del piede', 'Vorrei un consiglio'] };
 const TERZA_MANICURE = QUIZ_TERZA['MANI E PIEDI'];
 Object.defineProperty(QUIZ_TERZA, 'MANI E PIEDI', { get: () => quizAnswers[1] === 'Pedicure' ? TERZA_PEDICURE : TERZA_MANICURE });
 
