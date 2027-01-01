@@ -130,6 +130,16 @@ const QUIZ_STEPS = [
   }
 ];
 
+// Risposte della SECONDA domanda: cambiano in base alla scelta fatta nella prima
+const QUIZ_RISPOSTE = {
+  'LASER': ['Epilare viso o piccole zone', 'Epilare gambe, inguine o ascelle', 'Epilare schiena, petto o braccia', 'Capire se il laser è adatto a me'],
+  'VISO': ['Luminosità', 'Idratazione', 'Detersione profonda', 'Un momento di relax'],
+  'CORPO': ['Relax con un massaggio', 'Pelle morbida e nutrita', 'Leggerezza', 'Cura della silhouette'],
+  'CIGLIA E SOPRACCIGLIA': ['Ciglia incurvate al naturale', 'Ciglia più lunghe e folte', 'Sopracciglia ordinate', 'Vorrei un consiglio'],
+  'MANI E PIEDI': ['Manicure', 'Pedicure', 'Entrambe', 'Nutrire la pelle'],
+  'DERMOPIGMENTAZIONE': ['Sopracciglia', 'Labbra', 'Occhi', 'Vorrei un consiglio']
+};
+
 const SPECIALS_TABS = [
   { id: 'tips', label: 'Beauty Tips' },
   { id: 'prodotti', label: 'Prodotti Consigliati' },
@@ -303,7 +313,9 @@ modal.addEventListener('click', (e) => { if (e.target === modal) closeTreatmentM
 function renderQuiz() {
   const container = document.getElementById('quiz-container');
   if (!quizCompleted) {
-    const step = QUIZ_STEPS[quizStep];
+    const step = quizStep === 1
+      ? { question: 'Cosa ti interessa di più?', options: QUIZ_RISPOSTE[quizAnswers[0]].map((r) => ({ label: r, value: r })) }
+      : QUIZ_STEPS[quizStep];
     const pct = Math.round(((quizStep + 1) / QUIZ_STEPS.length) * 100);
     container.innerHTML = `
       <div>
