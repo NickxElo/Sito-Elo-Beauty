@@ -105,9 +105,9 @@ const QUIZ_STEPS = [
     options: [
       { label: 'Viso & Pelle', value: 'VISO', icon: 'sun' },
       { label: 'Corpo & Benessere', value: 'CORPO', icon: 'droplets' },
-      { label: 'Sguardo (Ciglia e Sopracciglia)', value: 'CIGLIA E SOPRACCIGLIA', icon: 'eye' },
+      { label: 'Ciglia e Sopracciglia', value: 'CIGLIA E SOPRACCIGLIA', icon: 'eye' },
       { label: 'Mani & Piedi', value: 'MANI E PIEDI', icon: 'feather' },
-      { label: 'Epilazione Progressiva', value: 'LASER', icon: 'sparkles' },
+      { label: 'Epilazione Laser', value: 'LASER', icon: 'sparkles' },
       { label: 'Definizione dei Lineamenti', value: 'DERMOPIGMENTAZIONE', icon: 'compass' }
     ]
   },
@@ -132,10 +132,10 @@ const QUIZ_STEPS = [
 
 // Risposte della SECONDA domanda: cambiano in base alla scelta fatta nella prima
 const QUIZ_RISPOSTE = {
-  'LASER': ['Epilare viso o piccole zone', 'Epilare gambe, inguine o ascelle', 'Epilare schiena, petto o braccia', 'Capire se il laser è adatto a me'],
-  'VISO': ['Luminosità', 'Idratazione', 'Detersione profonda', 'Un momento di relax'],
-  'CORPO': ['Relax con un massaggio', 'Pelle morbida e nutrita', 'Leggerezza', 'Cura della silhouette'],
-  'CIGLIA E SOPRACCIGLIA': ['Ciglia incurvate al naturale', 'Ciglia più lunghe e folte', 'Sopracciglia ordinate', 'Vorrei un consiglio'],
+  'LASER': ['Epilazione viso', 'Epilazione gambe, inguine o ascelle', 'Epilazione schiena, petto o braccia', 'Check-up e consulenza dedicata'],
+  'VISO': ['Antiage', 'Idratazione e Luminosità', 'Acne', 'Consulenza e analisi della pelle'],
+  'CORPO': ['Relax con un massaggio', 'Peeling e Nutrimento', 'Cellulite e Ritenzione', 'Check-up e consulenza dedicata'],
+  'CIGLIA E SOPRACCIGLIA': ['Laminazione ciglia metodo coreano', 'Laminazione sopracciglia metodo coreano', 'Ciglia più lunghe e folte', 'Dermopigmentazione'],
   'MANI E PIEDI': ['Manicure', 'Pedicure', 'Entrambe', 'Nutrire la pelle'],
   'DERMOPIGMENTAZIONE': ['Sopracciglia', 'Labbra', 'Occhi', 'Vorrei un consiglio']
 };
