@@ -70,7 +70,7 @@ const TREATMENTS = [
     fullDesc: 'Manicure e pedicure con cura di unghie, cuticole e pelle, anche con trattamenti nutrienti dedicati.',
     benefits: ['Mani e piedi curati', 'Attenzione all’igiene', 'Pelle morbida', 'Finitura a scelta'],
     duration: 'Variabile in base al trattamento',
-    foto: 'foto/mani-piedi.jpg',
+    foto: 'foto/mani.jpg',
     image: 'https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=1000&q=80'
   },
   {
