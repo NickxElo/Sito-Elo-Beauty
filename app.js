@@ -59,7 +59,7 @@ const TREATMENTS = [
     fullDesc: 'Trattamenti per nutrire la pelle e rilassarsi, e percorsi programmati per la cura della silhouette, da affiancare a uno stile di vita equilibrato.',
     benefits: ['Percorso personalizzato', 'Pelle morbida e nutrita', 'Sensazione di leggerezza', 'Momenti dedicati a te'],
     duration: 'Variabile in base al trattamento',
-    foto: 'foto/corpo.jpg',
+    foto: 'foto/corpo.jpeg',
     image: 'https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1000&q=80'
   },
   {
