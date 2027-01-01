@@ -1,6 +1,4 @@
-@font-face { font-family: "Lora"; src: url("fonts/lora.ttf"); font-weight: 400 700; font-display: swap; }
-@font-face { font-family: "Lora"; src: url("fonts/lora-italic.ttf"); font-weight: 400 700; font-style: italic; font-display: swap; }
-@font-face { font-family: "DM Sans"; src: url("fonts/dmsans.ttf"); font-weight: 100 900; font-display: swap; }
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap');
 
 /* COLORI: cambia qui per modificare la palette */
 :root {
@@ -10,8 +8,8 @@
   --tortora: #a8947f;
   --tortora-scuro: #756252;
   --cioccolato: #3b2a22;
-  --titoli: "Lora", Georgia, serif;
-  --testo: "DM Sans", system-ui, sans-serif;
+  --titoli: "Cormorant Garamond", Georgia, serif;
+  --testo: "Plus Jakarta Sans", system-ui, sans-serif;
   --pad: clamp(1.25rem, 6vw, 7rem);
 }
 
