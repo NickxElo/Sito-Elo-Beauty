@@ -23,20 +23,20 @@ const DATI = {
   /* FOTO: carica i file nella cartella "foto" con ESATTAMENTE questi nomi.
      Finché una foto manca, il sito mostra un riquadro decorativo. */
   foto: {
-    hero: "fotohero.jpg",
-    centro: "fotocentro.jpg",
-    centro2: "fotodettaglio.jpg",
-    consuelo: "fotoconsuelo.jpg",
-    giada: "fotogiada.jpg"
+    hero: "foto/hero.jpg",
+    centro: "foto/centro.jpg",
+    centro2: "foto/dettaglio.jpg",
+    consuelo: "foto/consuelo.jpg",
+    giada: "foto/giada.jpg"
   },
 
   galleria: [
-    "fotogalleria-1.jpg",
-    "fotogalleria-2.jpg",
-    "fotogalleria-3.jpg",
-    "fotogalleria-4.jpg",
-    "fotogalleria-5.jpg",
-    "fotogalleria-6.jpg"
+    "foto/galleria-1.jpg",
+    "foto/galleria-2.jpg",
+    "foto/galleria-3.jpg",
+    "foto/galleria-4.jpg",
+    "foto/galleria-5.jpg",
+    "foto/galleria-6.jpg"
   ],
 
   /* RECENSIONI: inserisci solo recensioni vere, con il consenso della cliente.
