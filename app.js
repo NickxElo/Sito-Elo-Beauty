@@ -146,14 +146,19 @@ const QUIZ_TERZA = {
   'VISO': { domanda: 'Come preferisci iniziare?', risposte: ['Un trattamento singolo', 'Un percorso nel tempo', 'Vorrei prima una consulenza'] },
   'CORPO': { domanda: 'Come preferisci iniziare?', risposte: ['Un trattamento singolo', 'Un percorso nel tempo', 'Vorrei prima una consulenza'] },
   'CIGLIA E SOPRACCIGLIA': { domanda: 'Che effetto preferisci?', risposte: ['Molto naturale', 'Definito', 'Intenso', 'Vorrei un consiglio'] },
-  'MANI E PIEDI': { domanda: 'Che stile preferisci?', risposte: ['Naturale', 'Colore', 'Decorazioni', 'Vorrei un consiglio'] },
+  'MANI E PIEDI': { domanda: 'Che stile preferisci?', risposte: ['Semipermanente', 'Refill gel', 'Ricostruzione unghie', 'Vorrei un consiglio'] },
   'DERMOPIGMENTAZIONE': { domanda: 'Hai già un trucco permanente?', risposte: ['No, è la prima volta', 'Sì, vorrei un ritocco', 'Vorrei prima una consulenza'] }
+  // Terza domanda diversa se nella seconda si sceglie "Pedicure"
+const TERZA_PEDICURE = { domanda: 'Di cosa hanno bisogno i tuoi piedi?', risposte: ['Cura estetica', 'Smalto', 'Pelle secca o ispessita', 'Vorrei un consiglio'] };
+const TERZA_MANICURE = QUIZ_TERZA['MANI E PIEDI'];
+Object.defineProperty(QUIZ_TERZA, 'MANI E PIEDI', { get: () => quizAnswers[1] === 'Pedicure' ? TERZA_PEDICURE : TERZA_MANICURE });
 };
 
 const SPECIALS_TABS = [
   { id: 'tips', label: 'Beauty Tips' },
   { id: 'prodotti', label: 'Prodotti Consigliati' },
   { id: 'regali', label: 'Buoni Regalo' }
+  
 ];
 
 // Stato globale
