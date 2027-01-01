@@ -352,9 +352,10 @@ function renderQuiz() {
     `;
     container.querySelectorAll('.quiz-opt').forEach((btn) => {
       btn.addEventListener('click', () => {
-        // Questa risposta apre subito WhatsApp (il testo deve essere uguale a quello in QUIZ_RISPOSTE)
-        if (btn.dataset.val === 'Capire se il laser è adatto a me') {
-          window.open(getWhatsAppLink('Ciao Elo Beauty House, vorrei capire se l’epilazione laser è adatta a me.'), '_blank');
+        // Nella seconda domanda, le risposte che contengono "consulenza" aprono subito WhatsApp
+        if (quizStep === 1 && /consulenza/i.test(btn.dataset.val)) {
+          const area = TREATMENTS.find((t) => t.category === quizAnswers[0]).title;
+          window.open(getWhatsAppLink(`Ciao Elo Beauty House, vorrei un check-up e una consulenza dedicata per: ${area}.`), '_blank');
           return;
         }
         quizAnswers[quizStep] = btn.dataset.val;
@@ -375,7 +376,7 @@ function renderQuiz() {
         <h3 class="font-serif-elo text-3xl sm:text-4xl text-[#3B2A22] mb-3">${rec.title}</h3>
         <p class="text-sm sm:text-base text-[#3B2A22]/80 max-w-xl mx-auto mb-8 font-light">${rec.shortDesc}</p>
         <div class="flex flex-col sm:flex-row justify-center gap-3.5">
-          <a href="${getWhatsAppLink(`Ciao Elo Beauty House, ho completato la guida sul sito e mi piacerebbe ricevere informazioni su: ${rec.title}.`)}" target="_blank" rel="noopener noreferrer"
+          <a href="${getWhatsAppLink(`Ciao Elo Beauty House, ho completato la guida sul sito e mi piacerebbe ricevere informazioni su: ${rec.title}.\nMi interessa: ${quizAnswers[1]}.\n${QUIZ_TERZA[quizAnswers[0]].domanda} ${quizAnswers[2]}.`)}" target="_blank" rel="noopener noreferrer"
              class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-[#3B2A22] text-[#FDFBF9] hover:bg-[#523c31] text-xs uppercase tracking-[0.18em] transition-colors">
             <i data-lucide="message-circle" class="w-4 h-4"></i> Prenota consulenza su WhatsApp
           </a>
