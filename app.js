@@ -48,7 +48,7 @@ const TREATMENTS = [
     fullDesc: 'Trattamenti personalizzati e percorsi per la pelle che appare spenta o stressata: detersione delicata, esfoliazione, nutrimento e massaggio, scelti dopo aver osservato le esigenze della pelle.',
     benefits: ['Scelta in base al tipo di pelle', 'Pelle idratata e dall’aspetto luminoso', 'Consigli per la cura a casa', 'Un momento di relax'],
     duration: 'Variabile in base al trattamento',
-    foto: 'foto/viso.jpg',
+    foto: 'foto/viso.jpeg',
     image: 'https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=1000&q=80'
   },
   {
