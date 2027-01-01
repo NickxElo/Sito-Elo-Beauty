@@ -1,0 +1,1143 @@
+<!DOCTYPE html>
+<html lang="it" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elo Beauty House | Estetica &amp; Benessere</title>
+  <meta name="description" content="Elo Beauty House di Consuelo e Giada a Cervia. Trattamenti viso, corpo, epilazione laser, manicure, pedicure, ciglia, sopracciglia e dermopigmentazione." />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Cormorant Garamond + Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #FDFBF9;
+      color: #3B2A22;
+    }
+    .font-serif-elo {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(18px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-up {
+      animation: fadeUp 0.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-[#FDFBF9] text-[#3B2A22] selection:bg-[#E6DCD1] selection:text-[#3B2A22]">
+
+  <!-- ====================================================================
+       1. HEADER / NAVIGAZIONE
+       ==================================================================== -->
+  <header id="main-header" class="fixed top-0 left-0 right-0 z-40 transition-all duration-500 bg-transparent py-5">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 flex items-center justify-between">
+      <!-- Logo Wordmark -->
+      <a href="#hero" id="header-logo" class="text-left group focus:outline-none transition-colors text-[#FDFBF9]">
+        <span class="font-serif-elo text-2xl sm:text-3xl tracking-wide font-medium block leading-none">
+          Elo Beauty House
+        </span>
+        <span id="header-subtitle" class="text-[10px] tracking-[0.26em] uppercase block mt-1 opacity-80 text-[#E6DCD1]">
+          Estetica &amp; Benessere
+        </span>
+      </a>
+
+      <!-- Menu Desktop -->
+      <nav class="hidden lg:flex items-center gap-8">
+        <a href="#chi-siamo" class="nav-link text-xs uppercase tracking-[0.18em] transition-opacity hover:opacity-70 text-[#FDFBF9]">Chi Siamo</a>
+        <a href="#trattamenti" class="nav-link text-xs uppercase tracking-[0.18em] transition-opacity hover:opacity-70 text-[#FDFBF9]">Trattamenti</a>
+        <a href="#team" class="nav-link text-xs uppercase tracking-[0.18em] transition-opacity hover:opacity-70 text-[#FDFBF9]">Team</a>
+        <a href="#filosofia" class="nav-link text-xs uppercase tracking-[0.18em] transition-opacity hover:opacity-70 text-[#FDFBF9]">Esperienza</a>
+        <a href="#guida" class="nav-link text-xs uppercase tracking-[0.18em] transition-opacity hover:opacity-70 text-[#FDFBF9]">Guida</a>
+        <a href="#galleria" class="nav-link text-xs uppercase tracking-[0.18em] transition-opacity hover:opacity-70 text-[#FDFBF9]">Galleria</a>
+      </nav>
+
+      <!-- CTA Desktop + Hamburger Mobile -->
+      <div class="flex items-center gap-3">
+        <a id="header-cta" href="#" target="_blank" rel="noopener noreferrer"
+           class="hidden sm:inline-flex items-center gap-2 px-6 py-2.5 rounded-full text-xs uppercase tracking-[0.18em] transition-all duration-300 bg-[#FDFBF9] text-[#3B2A22] hover:bg-[#E6DCD1]">
+          Prenota
+          <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+        </a>
+
+        <button id="mobile-menu-btn" aria-label="Apri menu"
+                class="lg:hidden p-2 rounded-full transition-colors text-[#FDFBF9] hover:bg-white/10">
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div id="mobile-menu" class="fixed inset-0 z-50 lg:hidden hidden">
+    <div id="mobile-menu-overlay" class="absolute inset-0 bg-[#3B2A22]/50 backdrop-blur-sm"></div>
+    <div class="absolute right-0 top-0 bottom-0 w-4/5 max-w-sm bg-[#F7F3EE] p-8 flex flex-col justify-between shadow-2xl">
+      <div>
+        <div class="flex items-center justify-between mb-10">
+          <span class="font-serif-elo text-2xl text-[#3B2A22]">Elo Beauty House</span>
+          <button id="mobile-menu-close" aria-label="Chiudi menu" class="p-2 text-[#3B2A22] hover:bg-[#E6DCD1] rounded-full">
+            <i data-lucide="x" class="w-5 h-5"></i>
+          </button>
+        </div>
+        <nav class="flex flex-col gap-5">
+          <a href="#chi-siamo" class="mobile-nav-link text-left font-serif-elo text-2xl text-[#3B2A22] hover:text-[#9E8E81] transition-colors border-b border-[#E6DCD1] pb-2.5">Chi Siamo</a>
+          <a href="#trattamenti" class="mobile-nav-link text-left font-serif-elo text-2xl text-[#3B2A22] hover:text-[#9E8E81] transition-colors border-b border-[#E6DCD1] pb-2.5">Trattamenti</a>
+          <a href="#team" class="mobile-nav-link text-left font-serif-elo text-2xl text-[#3B2A22] hover:text-[#9E8E81] transition-colors border-b border-[#E6DCD1] pb-2.5">Team</a>
+          <a href="#filosofia" class="mobile-nav-link text-left font-serif-elo text-2xl text-[#3B2A22] hover:text-[#9E8E81] transition-colors border-b border-[#E6DCD1] pb-2.5">Filosofia &amp; Tecnologie</a>
+          <a href="#guida" class="mobile-nav-link text-left font-serif-elo text-2xl text-[#3B2A22] hover:text-[#9E8E81] transition-colors border-b border-[#E6DCD1] pb-2.5">Trova il tuo trattamento</a>
+          <a href="#specials" class="mobile-nav-link text-left font-serif-elo text-2xl text-[#3B2A22] hover:text-[#9E8E81] transition-colors border-b border-[#E6DCD1] pb-2.5">Approfondimenti</a>
+          <a href="#galleria" class="mobile-nav-link text-left font-serif-elo text-2xl text-[#3B2A22] hover:text-[#9E8E81] transition-colors border-b border-[#E6DCD1] pb-2.5">Galleria</a>
+          <a href="#contatti" class="mobile-nav-link text-left font-serif-elo text-2xl text-[#3B2A22] hover:text-[#9E8E81] transition-colors border-b border-[#E6DCD1] pb-2.5">Contatti &amp; Orari</a>
+        </nav>
+      </div>
+
+      <div class="space-y-4">
+        <a id="mobile-wa-btn" href="#" target="_blank" rel="noopener noreferrer"
+           class="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-[#3B2A22] text-[#FDFBF9] text-xs uppercase tracking-[0.18em]">
+          <i data-lucide="message-circle" class="w-4 h-4"></i>
+          Prenota su WhatsApp
+        </a>
+        <p class="text-xs text-[#9E8E81] text-center">
+          Lun – Ven: 10:00 – 18:00 · Sab: 10:00 – 16:00
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ====================================================================
+       2. HERO SECTION
+       ==================================================================== -->
+  <section id="hero" class="relative min-h-[92vh] sm:min-h-screen flex items-end sm:items-center overflow-hidden bg-[#3B2A22]">
+    <img
+      src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=2000&q=85"
+      alt="Atmosfera rilassante di Elo Beauty House"
+      class="absolute inset-0 w-full h-full object-cover object-center scale-105 opacity-75"
+    />
+    <div class="absolute inset-0 bg-gradient-to-t from-[#3B2A22]/85 via-[#3B2A22]/35 to-[#3B2A22]/30"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-5 sm:px-8 pt-32 pb-16 sm:py-28 w-full">
+      <div class="max-w-2xl animate-fade-up">
+        <span class="inline-flex items-center gap-2 text-[#E6DCD1] text-xs uppercase tracking-[0.25em] mb-5">
+          <span class="w-8 h-[1px] bg-[#E6DCD1]/70"></span>
+          Elo Beauty House
+        </span>
+        <h1 class="font-serif-elo text-5xl sm:text-6xl lg:text-7xl text-[#FDFBF9] leading-[1.06] font-normal mb-6">
+          Dove la cura diventa un rituale di <em class="italic text-[#E6DCD1]">armonia</em>
+        </h1>
+        <p class="text-[#F7F3EE]/90 text-base sm:text-lg font-light leading-relaxed max-w-xl mb-9">
+          Un rifugio dedicato alla bellezza consapevole, all’ascolto e alla cura dei dettagli.
+          Trattamenti viso, corpo, sguardo ed estetica avanzata studiati su misura per te.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a id="hero-wa-btn" href="#" target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-full bg-[#FDFBF9] text-[#3B2A22] hover:bg-[#E6DCD1] transition-all duration-300 text-xs uppercase tracking-[0.2em] font-medium">
+            Prenota il tuo appuntamento
+            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+          </a>
+          <a href="#trattamenti"
+             class="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full border border-[#FDFBF9]/50 text-[#FDFBF9] hover:bg-[#FDFBF9]/10 transition-all duration-300 text-xs uppercase tracking-[0.2em]">
+            Scopri i trattamenti
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       3. PRESENTAZIONE: L'ESSENZA DI ELO
+       ==================================================================== -->
+  <section id="chi-siamo" class="py-20 sm:py-28 bg-[#FDFBF9]">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+      <div class="lg:col-span-6 relative">
+        <div class="aspect-[4/5] rounded-2xl overflow-hidden bg-[#E6DCD1]">
+          <img
+            src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=1000&q=80"
+            alt="Rituale di benessere Elo Beauty House"
+            class="w-full h-full object-cover"
+          />
+        </div>
+        <div class="hidden sm:block absolute -bottom-6 -right-6 bg-[#F7F3EE] p-6 rounded-xl shadow-[0_12px_35px_rgba(59,42,34,0.08)] max-w-[240px] border border-[#E6DCD1]">
+          <p class="font-serif-elo italic text-xl text-[#3B2A22] leading-snug">
+            “Ogni dettaglio è pensato per farti sentire accolta e ascoltata.”
+          </p>
+        </div>
+      </div>
+
+      <div class="lg:col-span-6">
+        <span class="text-xs uppercase tracking-[0.24em] text-[#9E8E81] block mb-3">
+          L’Essenza di Elo
+        </span>
+        <h2 class="font-serif-elo text-4xl sm:text-5xl text-[#3B2A22] leading-[1.12] mb-6">
+          Un’estetica raffinata, costruita intorno alle tue reali esigenze
+        </h2>
+        <p class="text-[#3B2A22]/80 leading-relaxed mb-5 font-light">
+          <strong>Elo Beauty House</strong> nasce dal desiderio di creare uno spazio calmo,
+          elegante e riservato, lontano dalla frenesia quotidiana. Crediamo in una bellezza
+          naturale, mai forzata, che prende forma attraverso la competenza tecnica, la qualità
+          dei protocolli e un’attenzione sincera verso la persona.
+        </p>
+        <p class="text-[#3B2A22]/80 leading-relaxed mb-8 font-light">
+          Che tu stia cercando un percorso mirato per la pelle, la cura dello sguardo,
+          l’epilazione laser o un momento di puro benessere per mani, piedi e corpo, ti
+          accompagniamo con un approccio trasparente, calibrato e sempre rispettoso della tua
+          unicità.
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-5 pt-6 border-t border-[#E6DCD1]">
+          <div>
+            <h3 class="font-serif-elo text-2xl text-[#3B2A22] mb-1">Ascolto</h3>
+            <p class="text-xs text-[#9E8E81] leading-relaxed">Consulenza iniziale prima di ogni percorso.</p>
+          </div>
+          <div>
+            <h3 class="font-serif-elo text-2xl text-[#3B2A22] mb-1">Precisione</h3>
+            <p class="text-xs text-[#9E8E81] leading-relaxed">Protocolli eseguiti con cura sartoriale.</p>
+          </div>
+          <div>
+            <h3 class="font-serif-elo text-2xl text-[#3B2A22] mb-1">Armonia</h3>
+            <p class="text-xs text-[#9E8E81] leading-relaxed">Risultati eleganti e sempre naturali.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       4. TRATTAMENTI CON FILTRO INTERATTIVO E MODALE
+       ==================================================================== -->
+  <section id="trattamenti" class="py-20 sm:py-28 bg-[#F7F3EE]">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs uppercase tracking-[0.24em] text-[#9E8E81] block mb-3">
+          Menu dei Servizi
+        </span>
+        <h2 class="font-serif-elo text-4xl sm:text-5xl text-[#3B2A22] mb-4">
+          I Nostri Trattamenti
+        </h2>
+        <p class="text-sm sm:text-base text-[#3B2A22]/75 font-light">
+          Seleziona una categoria per esplorare i percorsi disponibili. Clicca su ogni scheda
+          per approfondire descrizione, benefici e richiedere informazioni.
+        </p>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div id="category-tabs" class="flex overflow-x-auto no-scrollbar justify-start sm:justify-center gap-2.5 pb-4 mb-10"></div>
+
+      <!-- Grid Trattamenti -->
+      <div id="treatments-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-7"></div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       5. TECNOLOGIE & FILOSOFIA DEI SERVIZI
+       ==================================================================== -->
+  <section id="filosofia" class="py-20 sm:py-28 bg-[#3B2A22] text-[#FDFBF9]">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-5">
+          <span class="text-xs uppercase tracking-[0.24em] text-[#E6DCD1]/80 block mb-3">
+            La Filosofia del Benessere
+          </span>
+          <h2 class="font-serif-elo text-4xl sm:text-5xl text-[#FDFBF9] leading-[1.12] mb-6">
+            Tecnologia consapevole e rispetto profondo della pelle
+          </h2>
+          <p class="text-[#F7F3EE]/80 font-light leading-relaxed mb-8">
+            Nel nostro centro la scelta di ogni strumento, prodotto e metodica risponde a un
+            criterio preciso: garantire comfort, igiene rigorosa e armonia estetica. Non
+            promettiamo soluzioni standardizzate, ma percorsi costruiti passo dopo passo insieme
+            a te.
+          </p>
+          <a id="filosofia-wa-btn" href="#" target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-[#E6DCD1] text-[#3B2A22] hover:bg-[#FDFBF9] transition-colors text-xs uppercase tracking-[0.18em] font-medium">
+            Richiedi una consulenza
+            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+          </a>
+        </div>
+
+        <div class="lg:col-span-7 grid sm:grid-cols-2 gap-6">
+          <div class="p-7 rounded-2xl bg-[#FDFBF9]/5 border border-[#E6DCD1]/15 hover:bg-[#FDFBF9]/10 transition-colors">
+            <i data-lucide="shield-check" class="w-6 h-6 text-[#E6DCD1] mb-4 stroke-[1.5]"></i>
+            <h3 class="font-serif-elo text-2xl text-[#FDFBF9] mb-2">Igiene &amp; Sicurezza</h3>
+            <p class="text-sm text-[#F7F3EE]/75 font-light leading-relaxed">Ambienti curati e protocolli di preparazione attenti in ogni singola fase del trattamento.</p>
+          </div>
+          <div class="p-7 rounded-2xl bg-[#FDFBF9]/5 border border-[#E6DCD1]/15 hover:bg-[#FDFBF9]/10 transition-colors">
+            <i data-lucide="sparkles" class="w-6 h-6 text-[#E6DCD1] mb-4 stroke-[1.5]"></i>
+            <h3 class="font-serif-elo text-2xl text-[#FDFBF9] mb-2">Protocolli Moderni</h3>
+            <p class="text-sm text-[#F7F3EE]/75 font-light leading-relaxed">Metodiche aggiornate per epilazione laser, rigenerazione cutanea e cura dello sguardo.</p>
+          </div>
+          <div class="p-7 rounded-2xl bg-[#FDFBF9]/5 border border-[#E6DCD1]/15 hover:bg-[#FDFBF9]/10 transition-colors">
+            <i data-lucide="heart" class="w-6 h-6 text-[#E6DCD1] mb-4 stroke-[1.5]"></i>
+            <h3 class="font-serif-elo text-2xl text-[#FDFBF9] mb-2">Approccio Personalizzato</h3>
+            <p class="text-sm text-[#F7F3EE]/75 font-light leading-relaxed">Ogni seduta viene calibrata in base allo stato della pelle e agli obiettivi concordati.</p>
+          </div>
+          <div class="p-7 rounded-2xl bg-[#FDFBF9]/5 border border-[#E6DCD1]/15 hover:bg-[#FDFBF9]/10 transition-colors">
+            <i data-lucide="clock" class="w-6 h-6 text-[#E6DCD1] mb-4 stroke-[1.5]"></i>
+            <h3 class="font-serif-elo text-2xl text-[#FDFBF9] mb-2">Tempo di Qualità</h3>
+            <p class="text-sm text-[#F7F3EE]/75 font-light leading-relaxed">Appuntamenti gestiti senza fretta, per offrirti un’esperienza serena e rigenerante.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       6. TEAM: CONSUELO E GIADA
+       ==================================================================== -->
+  <section id="team" class="py-20 sm:py-28 bg-[#FDFBF9]">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <span class="text-xs uppercase tracking-[0.24em] text-[#9E8E81] block mb-3">
+          Le Persone
+        </span>
+        <h2 class="font-serif-elo text-4xl sm:text-5xl text-[#3B2A22] mb-4">
+          Consuelo &amp; Giada
+        </h2>
+        <p class="text-sm sm:text-base text-[#3B2A22]/75 font-light">
+          Unire competenza, ascolto e passione quotidiana per accompagnarti con professionalità
+          e naturalezza in ogni tuo percorso di bellezza.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-10 lg:gap-14 max-w-5xl mx-auto">
+        <!-- Consuelo -->
+        <div class="group">
+          <div class="aspect-[4/5] rounded-2xl overflow-hidden bg-[#E6DCD1] mb-6">
+            <img
+              src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=900&q=80"
+              alt="Consuelo - Titolare di Elo Beauty House"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
+            />
+          </div>
+          <span class="text-[11px] uppercase tracking-[0.22em] text-[#9E8E81]">Titolare &amp; Fondatrice</span>
+          <h3 class="font-serif-elo text-3xl text-[#3B2A22] mt-1 mb-3">Consuelo</h3>
+          <p class="text-sm text-[#3B2A22]/75 font-light leading-relaxed">
+            Alla guida di Elo Beauty House, Consuelo cura personalmente la filosofia del centro
+            e l’esperienza dedicata a ogni cliente. Il suo lavoro si fonda sull’attenzione ai
+            particolari, sull’ascolto attento e su una visione dell’estetica elegante,
+            misurata e profondamente rispettosa della persona.
+          </p>
+        </div>
+
+        <!-- Giada -->
+        <div class="group md:mt-10">
+          <div class="aspect-[4/5] rounded-2xl overflow-hidden bg-[#E6DCD1] mb-6">
+            <img
+              src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=900&q=80"
+              alt="Giada - Collaboratrice di Elo Beauty House"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
+            />
+          </div>
+          <span class="text-[11px] uppercase tracking-[0.22em] text-[#9E8E81]">Specialista Estetica</span>
+          <h3 class="font-serif-elo text-3xl text-[#3B2A22] mt-1 mb-3">Giada</h3>
+          <p class="text-sm text-[#3B2A22]/75 font-light leading-relaxed">
+            Al fianco di Consuelo, Giada contribuisce ogni giorno con precisione, dolcezza e
+            dedizione alla riuscita di ogni trattamento. La sua cura meticolosa nell’accoglienza
+            e nella pratica in cabina rende ogni appuntamento un momento piacevole e
+            rassicurante.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       7. GUIDA INTERATTIVA: TROVA IL TUO TRATTAMENTO
+       ==================================================================== -->
+  <section id="guida" class="py-20 sm:py-28 bg-[#E6DCD1]/45">
+    <div class="max-w-4xl mx-auto px-5 sm:px-8">
+      <div class="bg-[#FDFBF9] rounded-3xl p-8 sm:p-12 shadow-[0_18px_50px_rgba(59,42,34,0.06)] border border-[#E6DCD1]">
+        <div class="text-center mb-10">
+          <span class="text-xs uppercase tracking-[0.24em] text-[#9E8E81] block mb-2">
+            Guida Interattiva
+          </span>
+          <h2 class="font-serif-elo text-3xl sm:text-4xl text-[#3B2A22]">
+            Trova il Trattamento più adatto a te
+          </h2>
+        </div>
+
+        <div id="quiz-container"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       8. APPROFONDIMENTI: TIPS, PRODOTTI, BUONI REGALO, SPOSE
+       ==================================================================== -->
+  <section id="specials" class="py-20 sm:py-28 bg-[#FDFBF9]">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="text-xs uppercase tracking-[0.24em] text-[#9E8E81] block mb-3">
+          Spazio Dedicato
+        </span>
+        <h2 class="font-serif-elo text-4xl sm:text-5xl text-[#3B2A22]">
+          Cura, Ispirazione &amp; Occasioni Speciali
+        </h2>
+      </div>
+
+      <div id="specials-tabs" class="flex flex-wrap justify-center gap-2.5 mb-12"></div>
+
+      <div id="specials-content" class="bg-[#F7F3EE] rounded-3xl p-8 sm:p-12 border border-[#E6DCD1]"></div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       9. GALLERIA FOTOGRAFICA CON LIGHTBOX
+       ==================================================================== -->
+  <section id="galleria" class="py-20 sm:py-28 bg-[#F7F3EE]">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-12 gap-4">
+        <div>
+          <span class="text-xs uppercase tracking-[0.24em] text-[#9E8E81] block mb-2">
+            Atmosfera &amp; Dettagli
+          </span>
+          <h2 class="font-serif-elo text-4xl sm:text-5xl text-[#3B2A22]">Galleria</h2>
+        </div>
+        <a id="gallery-ig-link" href="#" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-2 text-xs uppercase tracking-[0.18em] text-[#3B2A22] hover:text-[#9E8E81] transition-colors">
+          <i data-lucide="instagram" class="w-4 h-4"></i>
+          Seguici su Instagram (@elobeautyhouse)
+        </a>
+      </div>
+
+      <div id="gallery-grid" class="grid grid-cols-2 md:grid-cols-3 gap-4 sm:gap-6"></div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       10. RECENSIONI (Predisposta per recensioni reali verificate)
+       ==================================================================== -->
+  <section class="py-20 sm:py-28 bg-[#FDFBF9]">
+    <div class="max-w-5xl mx-auto px-5 sm:px-8 text-center">
+      <i data-lucide="quote" class="w-8 h-8 text-[#E6DCD1] mx-auto mb-5"></i>
+      <span class="text-xs uppercase tracking-[0.24em] text-[#9E8E81] block mb-3">
+        Le Parole delle Nostre Clienti
+      </span>
+      <h2 class="font-serif-elo text-4xl sm:text-5xl text-[#3B2A22] mb-6">
+        Esperienze Autentiche
+      </h2>
+      <p class="text-sm sm:text-base text-[#3B2A22]/75 font-light max-w-2xl mx-auto mb-10 leading-relaxed">
+        Questa sezione è predisposta per ospitare esclusivamente le recensioni reali e
+        verificate delle clienti di Elo Beauty House.
+      </p>
+
+      <div class="grid sm:grid-cols-3 gap-6 text-left">
+        <div class="p-7 rounded-2xl bg-[#F7F3EE]/80 border border-dashed border-[#9E8E81]/40 flex flex-col justify-between min-h-[190px]">
+          <div>
+            <div class="flex gap-1 mb-3 text-[#E6DCD1]">
+              <i data-lucide="star" class="w-3.5 h-3.5"></i>
+              <i data-lucide="star" class="w-3.5 h-3.5"></i>
+              <i data-lucide="star" class="w-3.5 h-3.5"></i>
+              <i data-lucide="star" class="w-3.5 h-3.5"></i>
+              <i data-lucide="star" class="w-3.5 h-3.5"></i>
+            </div>
+            <p class="text-xs text-[#9E8E81] italic leading-relaxed">Spazio riservato a una futura recensione verificata di una cliente.</p>
+          </div>
+          <span class="text-[11px] uppercase tracking-[0.18em] text-[#3B2A22]/60 mt-5 block">— Cliente verificata</span>
+        </div>
+        <div class="p-7 rounded-2xl bg-[#F7F3EE]/80 border border-dashed border-[#9E8E81]/40 flex flex-col justify-between min-h-[190px]">
+          <div>
+            <div class="flex gap-1 mb-3 text-[#E6DCD1]">
+              <i data-lucide="star" class="w-3.5 h-3.5"></i>
+              <i data-lucide="star" class="w-3.5 h-3.5"></i>
+              <i data-lucide="star" class="w-3.5 h-3.5"></i>
+              <i data-lucide="star" class="w-3.5 h-3.5"></i>
+              <i data-lucide="star" class="w-3.5 h-3.5"></i>
+            </div>
+            <p class="text-xs text-[#9E8E81] italic leading-relaxed">Spazio riservato a una futura recensione verificata di una cliente.</p>
+          </div>
+          <span class="text-[11px] uppercase tracking-[0.18em] text-[#3B2A22]/60 mt-5 block">— Cliente verificata</span>
+        </div>
+        <div class="p-7 rounded-2xl bg-[#F7F3EE]/80 border border-dashed border-[#9E8E81]/40 flex flex-col justify-between min-h-[190px]">
+          <div>
+            <div class="flex gap-1 mb-3 text-[#E6DCD1]">
+              <i data-lucide="star" class="w-3.5 h-3.5"></i>
+              <i data-lucide="star" class="w-3.5 h-3.5"></i>
+              <i data-lucide="star" class="w-3.5 h-3.5"></i>
+              <i data-lucide="star" class="w-3.5 h-3.5"></i>
+              <i data-lucide="star" class="w-3.5 h-3.5"></i>
+            </div>
+            <p class="text-xs text-[#9E8E81] italic leading-relaxed">Spazio riservato a una futura recensione verificata di una cliente.</p>
+          </div>
+          <span class="text-[11px] uppercase tracking-[0.18em] text-[#3B2A22]/60 mt-5 block">— Cliente verificata</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       11. INVITO FINALE ALLA PRENOTAZIONE
+       ==================================================================== -->
+  <section class="py-20 sm:py-24 bg-[#E6DCD1]">
+    <div class="max-w-4xl mx-auto px-5 sm:px-8 text-center">
+      <span class="text-xs uppercase tracking-[0.24em] text-[#3B2A22]/70 block mb-3">
+        Ti Aspettiamo
+      </span>
+      <h2 class="font-serif-elo text-4xl sm:text-5xl text-[#3B2A22] mb-5">
+        Concediti un momento dedicato interamente a te
+      </h2>
+      <p class="text-sm sm:text-base text-[#3B2A22]/80 font-light max-w-xl mx-auto mb-8">
+        Scrivici su WhatsApp per ricevere informazioni sui trattamenti, richiedere una
+        consulenza o fissare il tuo prossimo appuntamento.
+      </p>
+      <a id="cta-final-wa" href="#" target="_blank" rel="noopener noreferrer"
+         class="inline-flex items-center gap-2.5 px-9 py-4 rounded-full bg-[#3B2A22] text-[#FDFBF9] hover:bg-[#523c31] transition-all text-xs uppercase tracking-[0.2em] font-medium">
+        <i data-lucide="message-circle" class="w-4 h-4"></i>
+        Prenota ora su WhatsApp
+      </a>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       12. FOOTER COMPLETO
+       ==================================================================== -->
+  <footer id="contatti" class="bg-[#3B2A22] text-[#FDFBF9] pt-16 pb-10">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-[#E6DCD1]/15">
+        <div>
+          <h3 class="font-serif-elo text-3xl mb-2">Elo Beauty House</h3>
+          <p class="text-xs text-[#E6DCD1]/80 uppercase tracking-[0.2em] mb-4">
+            di Consuelo &amp; Giada
+          </p>
+          <p class="text-sm text-[#F7F3EE]/70 font-light leading-relaxed">
+            Un centro estetico pensato per chi ricerca cura dei dettagli, ascolto e benessere
+            autentico in un ambiente elegante e riservato.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="text-xs uppercase tracking-[0.2em] text-[#E6DCD1] mb-4">Orari</h4>
+          <ul class="space-y-2.5 text-sm text-[#F7F3EE]/80 font-light">
+            <li class="flex justify-between gap-4"><span>Lunedì – Venerdì</span><span class="text-[#E6DCD1]">10:00 – 18:00</span></li>
+            <li class="flex justify-between gap-4"><span>Sabato</span><span class="text-[#E6DCD1]">10:00 – 16:00</span></li>
+            <li class="flex justify-between gap-4"><span>Domenica</span><span class="text-[#E6DCD1]">Chiuso</span></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-xs uppercase tracking-[0.2em] text-[#E6DCD1] mb-4">Contatti</h4>
+          <ul class="space-y-3 text-sm text-[#F7F3EE]/80 font-light">
+            <li class="flex items-start gap-2.5">
+              <i data-lucide="map-pin" class="w-4 h-4 text-[#E6DCD1] shrink-0 mt-0.5"></i>
+              <span id="footer-address">Via Francesco Cilea 7A, Cervia IT</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i data-lucide="phone" class="w-4 h-4 text-[#E6DCD1] shrink-0"></i>
+              <span id="footer-phone">+39 377 370 8660</span>
+            </li>
+            <li>
+              <a id="footer-ig-link" href="#" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center gap-2.5 hover:text-[#E6DCD1] transition-colors">
+                <i data-lucide="instagram" class="w-4 h-4 text-[#E6DCD1]"></i>
+                <span>@elobeautyhouse</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-xs uppercase tracking-[0.2em] text-[#E6DCD1] mb-4">Navigazione</h4>
+          <ul class="space-y-2 text-sm text-[#F7F3EE]/80 font-light">
+            <li><a href="#chi-siamo" class="hover:text-[#E6DCD1] transition-colors">Chi Siamo</a></li>
+            <li><a href="#trattamenti" class="hover:text-[#E6DCD1] transition-colors">Trattamenti</a></li>
+            <li><a href="#team" class="hover:text-[#E6DCD1] transition-colors">Consuelo &amp; Giada</a></li>
+            <li><a href="#guida" class="hover:text-[#E6DCD1] transition-colors">Guida Trattamenti</a></li>
+            <li><a href="#galleria" class="hover:text-[#E6DCD1] transition-colors">Galleria</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-[#E6DCD1]/60">
+        <p>© <span id="current-year"></span> Elo Beauty House. Tutti i diritti riservati.</p>
+        <p>Privacy &amp; Cookie Policy</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ====================================================================
+       PULSANTE WHATSAPP FLOTTANTE
+       ==================================================================== -->
+  <a id="floating-wa" href="#" target="_blank" rel="noopener noreferrer" aria-label="Contattaci su WhatsApp"
+     class="fixed bottom-6 right-6 z-40 inline-flex items-center gap-2.5 px-5 py-3.5 rounded-full bg-[#3B2A22] text-[#FDFBF9] shadow-[0_10px_30px_rgba(59,42,34,0.3)] hover:bg-[#523c31] hover:-translate-y-0.5 transition-all duration-300 border border-[#E6DCD1]/30">
+    <i data-lucide="message-circle" class="w-5 h-5 text-[#E6DCD1]"></i>
+    <span class="hidden sm:inline text-xs uppercase tracking-[0.16em]">WhatsApp</span>
+  </a>
+
+  <!-- ====================================================================
+       MODALE DETTAGLIO TRATTAMENTO
+       ==================================================================== -->
+  <div id="treatment-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6 bg-[#3B2A22]/65 backdrop-blur-sm">
+    <div id="treatment-modal-card" class="bg-[#FDFBF9] rounded-3xl max-w-3xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-[#E6DCD1]">
+      <div class="relative aspect-[16/9] bg-[#E6DCD1]">
+        <img id="modal-img" src="" alt="" class="w-full h-full object-cover" />
+        <button id="modal-close" aria-label="Chiudi scheda"
+                class="absolute top-4 right-4 w-10 h-10 rounded-full bg-[#FDFBF9]/90 text-[#3B2A22] flex items-center justify-center hover:bg-[#3B2A22] hover:text-[#FDFBF9] transition-colors">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+        <span id="modal-category" class="absolute bottom-4 left-4 px-3.5 py-1 rounded-full bg-[#FDFBF9]/90 text-[10px] uppercase tracking-[0.2em] text-[#3B2A22]"></span>
+      </div>
+
+      <div class="p-7 sm:p-10">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+          <h3 id="modal-title" class="font-serif-elo text-3xl sm:text-4xl text-[#3B2A22]"></h3>
+          <span class="inline-flex items-center gap-1.5 text-xs text-[#9E8E81]">
+            <i data-lucide="clock" class="w-3.5 h-3.5"></i>
+            <span id="modal-duration"></span>
+          </span>
+        </div>
+
+        <p id="modal-desc" class="text-sm sm:text-base text-[#3B2A22]/80 font-light leading-relaxed mb-6"></p>
+
+        <div class="mb-8">
+          <h4 class="text-xs uppercase tracking-[0.2em] text-[#9E8E81] mb-3.5">
+            Benefici &amp; Caratteristiche
+          </h4>
+          <ul id="modal-benefits" class="grid sm:grid-cols-2 gap-3"></ul>
+        </div>
+
+        <a id="modal-wa-btn" href="#" target="_blank" rel="noopener noreferrer"
+           class="w-full inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-full bg-[#3B2A22] text-[#FDFBF9] hover:bg-[#523c31] transition-colors text-xs uppercase tracking-[0.2em]">
+          <i data-lucide="message-circle" class="w-4 h-4"></i>
+          Prenota / Richiedi Info su WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ====================================================================
+       LIGHTBOX GALLERIA
+       ==================================================================== -->
+  <div id="lightbox" class="fixed inset-0 z-50 bg-[#3B2A22]/90 backdrop-blur-sm hidden items-center justify-center p-4">
+    <button id="lightbox-close" aria-label="Chiudi galleria" class="absolute top-6 right-6 p-2.5 rounded-full bg-[#FDFBF9]/10 text-[#FDFBF9] hover:bg-[#FDFBF9]/20">
+      <i data-lucide="x" class="w-6 h-6"></i>
+    </button>
+    <button id="lightbox-prev" aria-label="Immagine precedente" class="absolute left-4 sm:left-8 p-2.5 rounded-full bg-[#FDFBF9]/10 text-[#FDFBF9] hover:bg-[#FDFBF9]/20">
+      <i data-lucide="chevron-left" class="w-6 h-6"></i>
+    </button>
+    <div id="lightbox-content" class="max-w-4xl w-full text-center">
+      <img id="lightbox-img" src="" alt="" class="max-h-[78vh] mx-auto rounded-2xl object-contain" />
+      <p id="lightbox-caption" class="text-sm text-[#E6DCD1] mt-4 font-light"></p>
+    </div>
+    <button id="lightbox-next" aria-label="Immagine successiva" class="absolute right-4 sm:right-8 p-2.5 rounded-full bg-[#FDFBF9]/10 text-[#FDFBF9] hover:bg-[#FDFBF9]/20">
+      <i data-lucide="chevron-right" class="w-6 h-6"></i>
+    </button>
+  </div>
+
+  <!-- ====================================================================
+       JAVASCRIPT APPLICATIVO
+       ==================================================================== -->
+  <script>
+    const CONFIG = {
+      whatsappNumber: '393773708660',
+      instagramUrl: 'https://www.instagram.com/elobeautyhouse/',
+      instagramHandle: '@elobeautyhouse',
+      phoneDisplay: '+39 377 370 8660',
+      address: 'Via Francesco Cilea 7A, Cervia IT'
+    };
+
+    const getWhatsAppLink = (message) =>
+      `https://wa.me/${CONFIG.whatsappNumber}?text=${encodeURIComponent(message)}`;
+
+    const TREATMENT_CATEGORIES = [
+      'TUTTI', 'LASER', 'VISO', 'CORPO', 'MANI E PIEDI', 'CIGLIA E SOPRACCIGLIA', 'DERMOPIGMENTAZIONE'
+    ];
+
+    const TREATMENTS = [
+      {
+        id: 'epilazione-laser',
+        category: 'LASER',
+        title: 'Epilazione Laser',
+        shortDesc: 'Un percorso mirato per una pelle liscia, morbida e libera dai peli superflui nel massimo rispetto cutaneo.',
+        fullDesc: 'Il nostro percorso di epilazione laser è studiato a partire da una consulenza iniziale approfondita per valutare il fototipo, la densità del pelo e le caratteristiche della pelle. L’obiettivo è accompagnarti con sedute calibrate e confortevoli verso una progressiva e duratura riduzione della ricrescita.',
+        benefits: ['Consulenza personalizzata pre-trattamento', 'Approccio progressivo e delicato sulla pelle', 'Riduzione graduale dei peli incarniti e delle irritazioni', 'Comfort elevato durante ogni seduta'],
+        duration: 'Variabile in base alla zona',
+        image: 'https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1000&q=80'
+      },
+      {
+        id: 'trattamenti-viso',
+        category: 'VISO',
+        title: 'Trattamenti Viso Personalizzati',
+        shortDesc: 'Rituali su misura dedicati alla luminosità, all’idratazione profonda e all’equilibrio del viso.',
+        fullDesc: 'Ogni pelle ha esigenze uniche che cambiano con le stagioni e lo stile di vita. Presso Elo Beauty House iniziamo sempre con un’analisi attenta per comporre un rituale viso mirato: detersione delicata, attivi selezionati e manualità avvolgenti per restituire freschezza e armonia al volto.',
+        benefits: ['Protocollo su misura in base al tipo di pelle', 'Pelle visibilmente più idratata e distesa', 'Riequilibrio della barriera cutanea', 'Esperienza rilassante e rigenerante'],
+        duration: '60 – 75 min',
+        image: 'https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=1000&q=80'
+      },
+      {
+        id: 'rigenerazione-pelle',
+        category: 'VISO',
+        title: 'Cura e Rigenerazione della Pelle',
+        shortDesc: 'Percorsi mirati a stimolare il naturale rinnovamento cutaneo e migliorare grana e tono.',
+        fullDesc: 'Un percorso dedicato a chi desidera lavorare con costanza sulla qualità della pelle. Attraverso combinazioni equilibrate di esfoliazione dolce, nutrimento e tecniche stimolanti, supportiamo i naturali processi di rinnovamento cutaneo per un incarnato più uniforme e vitale.',
+        benefits: ['Texture cutanea più affinata e uniforme', 'Supporto ai naturali processi di rigenerazione', 'Aspetto riposato e luminoso', 'Consigli mirati per la skincare quotidiana'],
+        duration: '60 min',
+        image: 'https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=1000&q=80'
+      },
+      {
+        id: 'trattamenti-corpo',
+        category: 'CORPO',
+        title: 'Trattamenti Corpo Benessere',
+        shortDesc: 'Rituali avvolgenti per alleggerire le tensioni, nutrire i tessuti e ritrovare armonia.',
+        fullDesc: 'Uno spazio di ascolto e cura dedicato interamente al corpo. I nostri trattamenti combinano manualità specifiche e formulazioni selezionate per favorire il benessere generale, migliorare l’elasticità cutanea e regalarti un momento di autentica pausa dalla routine.',
+        benefits: ['Sensazione immediata di leggerezza e distensione', 'Pelle più elastica, nutrita e setosa', 'Attenzione mirata alle zone di maggiore tensione', 'Ambiente calmo e riservato'],
+        duration: '60 – 90 min',
+        image: 'https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1000&q=80'
+      },
+      {
+        id: 'percorsi-silhouette',
+        category: 'CORPO',
+        title: 'Percorsi Cura della Silhouette',
+        shortDesc: 'Programmi personalizzati dedicati a drenaggio, tonicità e rimodellamento armonioso.',
+        fullDesc: 'Costruiamo insieme percorsi graduali e realistici, rispettando i ritmi fisiologici del corpo. Attraverso sedute mirate a favorire il microcircolo e il drenaggio dei liquidi, lavoriamo con costanza su tonicità cutanea e armonia della silhouette.',
+        benefits: ['Piano personalizzato con monitoraggio progressivo', 'Supporto al drenaggio e alla leggerezza delle gambe', 'Miglioramento della compattezza cutanea', 'Approccio naturale e consapevole'],
+        duration: '50 – 75 min',
+        image: 'https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=1000&q=80'
+      },
+      {
+        id: 'manicure',
+        category: 'MANI E PIEDI',
+        title: 'Manicure Estetica e Cura delle Mani',
+        shortDesc: 'Cura meticolosa di unghie e cuticole per mani sempre ordinate, naturali ed eleganti.',
+        fullDesc: 'La bellezza delle mani nasce dalla salute dell’unghia naturale. Offriamo manicure eseguite con estrema precisione, attenzione all’igiene e alla pulizia delle cuticole, con finiture eleganti e durature pensate per valorizzare la forma della mano.',
+        benefits: ['Precisione e massima attenzione all’igiene', 'Cura e idratazione profonda di mani e cuticole', 'Finiture raffinate, pulite e naturali', 'Ampia scelta di tonalità neutre e di stagione'],
+        duration: '45 – 60 min',
+        image: 'https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=1000&q=80'
+      },
+      {
+        id: 'pedicure',
+        category: 'MANI E PIEDI',
+        title: 'Pedicure e Trattamenti Dedicati',
+        shortDesc: 'Benessere e cura estetica completa per piedi morbidi, leggeri e perfettamente curati.',
+        fullDesc: 'Un trattamento essenziale in ogni stagione dell’anno. Ci prendiamo cura dei tuoi piedi con delicatezza e precisione, trattando ispessimenti e cuticole e concludendo con idratazione e stesura impeccabile per un comfort duraturo.',
+        benefits: ['Sollievo e morbidezza immediata', 'Cura accurata di pelle e unghie', 'Risultato pulito ed elegante', 'Momento di puro relax'],
+        duration: '50 – 60 min',
+        image: 'https://images.unsplash.com/photo-1519014816548-bf5fe059798b?auto=format&fit=crop&w=1000&q=80'
+      },
+      {
+        id: 'laminazione-ciglia',
+        category: 'CIGLIA E SOPRACCIGLIA',
+        title: 'Laminazione Ciglia',
+        shortDesc: 'Curvatura, nutrimento e definizione per aprire lo sguardo in modo assolutamente naturale.',
+        fullDesc: 'La laminazione ciglia è il trattamento ideale per chi desidera uno sguardo più aperto e luminoso senza ricorrere alle extension. Le ciglia naturali vengono delicatamente curvate, nutrite e intensificate per un effetto ordinato e sofisticato.',
+        benefits: ['Valorizza esclusivamente le tue ciglia naturali', 'Effetto curvatura e ordine che dura settimane', 'Ideale per una routine mattutina più semplice', 'Risultato leggero, elegante e non artificiale'],
+        duration: '60 min',
+        image: 'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80'
+      },
+      {
+        id: 'laminazione-sopracciglia',
+        category: 'CIGLIA E SOPRACCIGLIA',
+        title: 'Laminazione Sopracciglia',
+        shortDesc: 'Sopracciglia più piene, ordinate e armoniose, studiate sulle proporzioni del tuo viso.',
+        fullDesc: 'Attraverso lo studio dell’arcata sopraccigliare, discipliniamo e definiamo i peli per creare un effetto naturalmente folto e simmetrico. Ogni dettaglio viene calibrato per incorniciare lo sguardo con dolcezza e naturalezza.',
+        benefits: ['Sopracciglia più disciplinate e dall’aspetto pieno', 'Forma personalizzata sull’armonia del volto', 'Risultato morbido e curato a lungo', 'Minima manutenzione quotidiana'],
+        duration: '45 – 60 min',
+        image: 'https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=1000&q=80'
+      },
+      {
+        id: 'extension-coreano',
+        category: 'CIGLIA E SOPRACCIGLIA',
+        title: 'Extension Ciglia – Metodo Coreano',
+        shortDesc: 'Leggerezza estrema e precisione sartoriale per uno sguardo raffinato e confortevole.',
+        fullDesc: 'Il metodo coreano si distingue per l’attenzione maniacale alla leggerezza, all’igiene dell’applicazione e alla salute della ciglia naturale. Studiamo la curvatura e la lunghezza più adatte a te per un risultato armonioso, soffice e su misura.',
+        benefits: ['Sensazione impercettibile e grande comfort', 'Risultato elegante e personalizzato sullo sguardo', 'Massimo rispetto della ciglia naturale', 'Applicazione precisa e accurata'],
+        duration: '90 – 120 min',
+        image: 'https://images.unsplash.com/photo-1583001931096-959e9a1a6223?auto=format&fit=crop&w=1000&q=80'
+      },
+      {
+        id: 'dermopigmentazione',
+        category: 'DERMOPIGMENTAZIONE',
+        title: 'Dermopigmentazione',
+        shortDesc: 'Definizione delicata e naturale dei lineamenti per valorizzare la tua bellezza ogni giorno.',
+        fullDesc: 'La dermopigmentazione presso Elo Beauty House segue una filosofia di assoluta naturalezza. Preceduta sempre da una consulenza dedicata e da uno studio preparatorio del viso, mira a riequilibrare e definire i tratti con pigmenti scelti in armonia con il tuo incarnato.',
+        benefits: ['Consulenza e progetto preparatorio personalizzato', 'Risultato morbido, sfumato e realistico', 'Armonizzazione delicata dei lineamenti', 'Attenzione scrupolosa a igiene e sicurezza'],
+        duration: 'Consulenza dedicata',
+        image: 'https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=1000&q=80'
+      }
+    ];
+
+    const GALLERY_IMAGES = [
+      { url: 'https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1200&q=80', caption: 'Atmosfera calda e rilassante dedicata al benessere' },
+      { url: 'https://images.unsplash.com/photo-1600334129128-685c5582fd35?auto=format&fit=crop&w=1200&q=80', caption: 'Rituali viso e corpo personalizzati' },
+      { url: 'https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=1200&q=80', caption: 'Formulazioni e dettagli scelti con cura' },
+      { url: 'https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=1200&q=80', caption: 'Cura attenta della pelle e rituali di rigenerazione' },
+      { url: 'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1200&q=80', caption: 'Cura dello sguardo: laminazione ed extension' },
+      { url: 'https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=1200&q=80', caption: 'Manicure elegante e attenzione ai dettagli' }
+    ];
+
+    const QUIZ_STEPS = [
+      {
+        question: 'Qual è l’area su cui desideri concentrarti oggi?',
+        options: [
+          { label: 'Viso & Pelle', value: 'VISO', icon: 'sun' },
+          { label: 'Corpo & Benessere', value: 'CORPO', icon: 'droplets' },
+          { label: 'Sguardo (Ciglia e Sopracciglia)', value: 'CIGLIA E SOPRACCIGLIA', icon: 'eye' },
+          { label: 'Mani & Piedi', value: 'MANI E PIEDI', icon: 'feather' },
+          { label: 'Epilazione Progressiva', value: 'LASER', icon: 'sparkles' },
+          { label: 'Definizione dei Lineamenti', value: 'DERMOPIGMENTAZIONE', icon: 'compass' }
+        ]
+      },
+      {
+        question: 'Quale sensazione o risultato cerchi principalmente?',
+        options: [
+          { label: 'Luminosità e idratazione profonda', value: 'luminosità' },
+          { label: 'Relax e leggerezza', value: 'relax' },
+          { label: 'Ordine ed eleganza naturale', value: 'naturalezza' },
+          { label: 'Praticità nella routine quotidiana', value: 'praticità' }
+        ]
+      },
+      {
+        question: 'Preferisci un appuntamento singolo o un percorso?',
+        options: [
+          { label: 'Un trattamento singolo per iniziare', value: 'singolo' },
+          { label: 'Un percorso personalizzato nel tempo', value: 'percorso' },
+          { label: 'Vorrei prima una consulenza dedicata', value: 'consulenza' }
+        ]
+      }
+    ];
+
+    const SPECIALS_TABS = [
+      { id: 'tips', label: 'Beauty Tips' },
+      { id: 'prodotti', label: 'Prodotti Consigliati' },
+      { id: 'regali', label: 'Buoni Regalo' },
+      { id: 'spose', label: 'Beauty Planner Spose' }
+    ];
+
+    // Stato globale
+    let activeCategory = 'TUTTI';
+    let quizStep = 0;
+    let quizAnswers = {};
+    let quizCompleted = false;
+    let activeSpecialTab = 'tips';
+    let currentLightboxIndex = 0;
+
+    // Inizializzazione link statici
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+    document.getElementById('header-cta').href = getWhatsAppLink('Ciao Elo Beauty House, vorrei ricevere informazioni per prenotare un appuntamento.');
+    document.getElementById('mobile-wa-btn').href = getWhatsAppLink('Ciao Elo Beauty House, vorrei ricevere informazioni per prenotare un appuntamento.');
+    document.getElementById('hero-wa-btn').href = getWhatsAppLink('Ciao Elo Beauty House, vorrei prenotare una consulenza o un trattamento.');
+    document.getElementById('filosofia-wa-btn').href = getWhatsAppLink('Ciao Elo Beauty House, vorrei ricevere maggiori informazioni sul vostro metodo di lavoro e prenotare una consulenza.');
+    document.getElementById('cta-final-wa').href = getWhatsAppLink('Ciao Elo Beauty House, vorrei prenotare un appuntamento. Quali disponibilità avete?');
+    document.getElementById('floating-wa').href = getWhatsAppLink('Ciao Elo Beauty House, vorrei ricevere informazioni o prenotare un appuntamento.');
+    document.getElementById('gallery-ig-link').href = CONFIG.instagramUrl;
+    document.getElementById('footer-ig-link').href = CONFIG.instagramUrl;
+
+    // Header scroll effect
+    const header = document.getElementById('main-header');
+    const logo = document.getElementById('header-logo');
+    const subtitle = document.getElementById('header-subtitle');
+    const headerCta = document.getElementById('header-cta');
+    const mobileBtn = document.getElementById('mobile-menu-btn');
+    const navLinks = document.querySelectorAll('.nav-link');
+
+    window.addEventListener('scroll', () => {
+      const scrolled = window.scrollY > 40;
+      if (scrolled) {
+        header.classList.add('bg-[#FDFBF9]/95', 'backdrop-blur-md', 'shadow-[0_2px_20px_rgba(59,42,34,0.06)]', 'py-3.5');
+        header.classList.remove('bg-transparent', 'py-5');
+        logo.classList.replace('text-[#FDFBF9]', 'text-[#3B2A22]');
+        subtitle.classList.replace('text-[#E6DCD1]', 'text-[#9E8E81]');
+        headerCta.classList.remove('bg-[#FDFBF9]', 'text-[#3B2A22]', 'hover:bg-[#E6DCD1]');
+        headerCta.classList.add('bg-[#3B2A22]', 'text-[#FDFBF9]', 'hover:bg-[#523c31]');
+        mobileBtn.classList.replace('text-[#FDFBF9]', 'text-[#3B2A22]');
+        navLinks.forEach((l) => l.classList.replace('text-[#FDFBF9]', 'text-[#3B2A22]'));
+      } else {
+        header.classList.remove('bg-[#FDFBF9]/95', 'backdrop-blur-md', 'shadow-[0_2px_20px_rgba(59,42,34,0.06)]', 'py-3.5');
+        header.classList.add('bg-transparent', 'py-5');
+        logo.classList.replace('text-[#3B2A22]', 'text-[#FDFBF9]');
+        subtitle.classList.replace('text-[#9E8E81]', 'text-[#E6DCD1]');
+        headerCta.classList.add('bg-[#FDFBF9]', 'text-[#3B2A22]', 'hover:bg-[#E6DCD1]');
+        headerCta.classList.remove('bg-[#3B2A22]', 'text-[#FDFBF9]', 'hover:bg-[#523c31]');
+        mobileBtn.classList.replace('text-[#3B2A22]', 'text-[#FDFBF9]');
+        navLinks.forEach((l) => l.classList.replace('text-[#3B2A22]', 'text-[#FDFBF9]'));
+      }
+    });
+
+    // Menu mobile
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileBtn.addEventListener('click', () => mobileMenu.classList.remove('hidden'));
+    document.getElementById('mobile-menu-close').addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    document.getElementById('mobile-menu-overlay').addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // Render Category Tabs & Treatments
+    function renderTreatments() {
+      const tabsEl = document.getElementById('category-tabs');
+      tabsEl.innerHTML = TREATMENT_CATEGORIES.map((cat) => {
+        const active = activeCategory === cat;
+        return `<button data-cat="${cat}" class="whitespace-nowrap px-5 py-2.5 rounded-full text-[11px] uppercase tracking-[0.18em] transition-all duration-300 border ${
+          active
+            ? 'bg-[#3B2A22] text-[#FDFBF9] border-[#3B2A22]'
+            : 'bg-[#FDFBF9] text-[#3B2A22] border-[#E6DCD1] hover:border-[#9E8E81]'
+        }">${cat}</button>`;
+      }).join('');
+
+      tabsEl.querySelectorAll('button').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          activeCategory = btn.dataset.cat;
+          renderTreatments();
+        });
+      });
+
+      const list = activeCategory === 'TUTTI' ? TREATMENTS : TREATMENTS.filter((t) => t.category === activeCategory);
+      const gridEl = document.getElementById('treatments-grid');
+      gridEl.innerHTML = list.map((item) => `
+        <article data-id="${item.id}" class="treatment-card group cursor-pointer bg-[#FDFBF9] rounded-2xl overflow-hidden border border-[#E6DCD1]/80 hover:shadow-[0_16px_40px_rgba(59,42,34,0.08)] transition-all duration-500 flex flex-col">
+          <div class="aspect-[4/3] overflow-hidden bg-[#E6DCD1] relative">
+            <img src="${item.image}" alt="${item.title}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+            <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-[#FDFBF9]/90 backdrop-blur-sm text-[10px] uppercase tracking-[0.18em] text-[#3B2A22]">${item.category}</span>
+          </div>
+          <div class="p-6 sm:p-7 flex flex-col flex-1">
+            <h3 class="font-serif-elo text-2xl sm:text-[26px] text-[#3B2A22] mb-2.5 group-hover:text-[#9E8E81] transition-colors">${item.title}</h3>
+            <p class="text-sm text-[#3B2A22]/75 font-light leading-relaxed mb-6 flex-1">${item.shortDesc}</p>
+            <div class="flex items-center justify-between pt-4 border-t border-[#E6DCD1]/70">
+              <span class="text-[11px] uppercase tracking-[0.18em] text-[#9E8E81]">Scopri il trattamento</span>
+              <span class="w-8 h-8 rounded-full bg-[#F7F3EE] group-hover:bg-[#3B2A22] group-hover:text-[#FDFBF9] flex items-center justify-center transition-colors">
+                <i data-lucide="chevron-right" class="w-4 h-4"></i>
+              </span>
+            </div>
+          </div>
+        </article>
+      `).join('');
+
+      gridEl.querySelectorAll('.treatment-card').forEach((card) => {
+        card.addEventListener('click', () => openTreatmentModal(card.dataset.id));
+      });
+
+      lucide.createIcons();
+    }
+
+    // Treatment Modal
+    const modal = document.getElementById('treatment-modal');
+    function openTreatmentModal(id) {
+      const t = TREATMENTS.find((x) => x.id === id);
+      if (!t) return;
+      document.getElementById('modal-img').src = t.image;
+      document.getElementById('modal-img').alt = t.title;
+      document.getElementById('modal-category').textContent = t.category;
+      document.getElementById('modal-title').textContent = t.title;
+      document.getElementById('modal-duration').textContent = t.duration;
+      document.getElementById('modal-desc').textContent = t.fullDesc;
+      document.getElementById('modal-benefits').innerHTML = t.benefits.map((b) => `
+        <li class="flex items-start gap-2.5 text-sm text-[#3B2A22]/85">
+          <i data-lucide="check" class="w-4 h-4 text-[#9E8E81] shrink-0 mt-0.5"></i>
+          <span>${b}</span>
+        </li>
+      `).join('');
+      document.getElementById('modal-wa-btn').href = getWhatsAppLink(`Ciao Elo Beauty House, vorrei ricevere informazioni o prenotare il trattamento: ${t.title}.`);
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      lucide.createIcons();
+    }
+    function closeTreatmentModal() {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+    document.getElementById('modal-close').addEventListener('click', closeTreatmentModal);
+    modal.addEventListener('click', (e) => { if (e.target === modal) closeTreatmentModal(); });
+
+    // Quiz
+    function renderQuiz() {
+      const container = document.getElementById('quiz-container');
+      if (!quizCompleted) {
+        const step = QUIZ_STEPS[quizStep];
+        const pct = Math.round(((quizStep + 1) / QUIZ_STEPS.length) * 100);
+        container.innerHTML = `
+          <div>
+            <div class="flex items-center justify-between text-xs text-[#9E8E81] mb-3">
+              <span>Domanda ${quizStep + 1} di ${QUIZ_STEPS.length}</span>
+              <span>${pct}%</span>
+            </div>
+            <div class="w-full h-1.5 bg-[#E6DCD1] rounded-full overflow-hidden mb-8">
+              <div class="h-full bg-[#3B2A22] transition-all duration-500" style="width: ${pct}%"></div>
+            </div>
+            <h3 class="font-serif-elo text-2xl sm:text-3xl text-[#3B2A22] mb-6 text-center">${step.question}</h3>
+            <div class="grid sm:grid-cols-2 gap-3.5">
+              ${step.options.map((opt) => `
+                <button data-val="${opt.value}" class="quiz-opt flex items-center gap-3.5 p-4 rounded-xl border border-[#E6DCD1] bg-[#F7F3EE]/60 hover:bg-[#3B2A22] hover:text-[#FDFBF9] hover:border-[#3B2A22] text-left transition-all duration-300 group">
+                  ${opt.icon ? `<i data-lucide="${opt.icon}" class="w-5 h-5 text-[#9E8E81] group-hover:text-[#E6DCD1] shrink-0"></i>` : ''}
+                  <span class="text-sm font-medium">${opt.label}</span>
+                </button>
+              `).join('')}
+            </div>
+            ${quizStep > 0 ? `<button id="quiz-prev" class="mt-6 text-xs uppercase tracking-[0.18em] text-[#9E8E81] hover:text-[#3B2A22] inline-flex items-center gap-1"><i data-lucide="chevron-left" class="w-4 h-4"></i> Domanda precedente</button>` : ''}
+          </div>
+        `;
+        container.querySelectorAll('.quiz-opt').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            quizAnswers[quizStep] = btn.dataset.val;
+            if (quizStep < QUIZ_STEPS.length - 1) quizStep++;
+            else quizCompleted = true;
+            renderQuiz();
+          });
+        });
+        const prevBtn = document.getElementById('quiz-prev');
+        if (prevBtn) prevBtn.addEventListener('click', () => { quizStep--; renderQuiz(); });
+      } else {
+        const rec = TREATMENTS.find((t) => t.category === quizAnswers[0]) || TREATMENTS[0];
+        container.innerHTML = `
+          <div class="text-center animate-fade-up">
+            <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#E6DCD1]/60 text-[11px] uppercase tracking-[0.18em] text-[#3B2A22] mb-4">
+              <i data-lucide="sparkles" class="w-3.5 h-3.5"></i> Il nostro consiglio per te
+            </span>
+            <h3 class="font-serif-elo text-3xl sm:text-4xl text-[#3B2A22] mb-3">${rec.title}</h3>
+            <p class="text-sm sm:text-base text-[#3B2A22]/80 max-w-xl mx-auto mb-8 font-light">${rec.shortDesc}</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-3.5">
+              <a href="${getWhatsAppLink(`Ciao Elo Beauty House, ho completato la guida sul sito e mi piacerebbe ricevere informazioni su: ${rec.title}.`)}" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-[#3B2A22] text-[#FDFBF9] hover:bg-[#523c31] text-xs uppercase tracking-[0.18em] transition-colors">
+                <i data-lucide="message-circle" class="w-4 h-4"></i> Prenota consulenza su WhatsApp
+              </a>
+              <button id="quiz-open-card" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full border border-[#3B2A22] text-[#3B2A22] hover:bg-[#F7F3EE] text-xs uppercase tracking-[0.18em] transition-colors">
+                Vedi scheda trattamento
+              </button>
+            </div>
+            <button id="quiz-reset" class="mt-6 text-xs uppercase tracking-[0.18em] text-[#9E8E81] hover:text-[#3B2A22] underline underline-offset-4">Ricomincia la guida</button>
+          </div>
+        `;
+        document.getElementById('quiz-open-card').addEventListener('click', () => openTreatmentModal(rec.id));
+        document.getElementById('quiz-reset').addEventListener('click', () => {
+          quizStep = 0; quizAnswers = {}; quizCompleted = false; renderQuiz();
+        });
+      }
+      lucide.createIcons();
+    }
+
+    // Specials Tabs
+    function renderSpecials() {
+      const tabsEl = document.getElementById('specials-tabs');
+      tabsEl.innerHTML = SPECIALS_TABS.map((t) => `
+        <button data-tab="${t.id}" class="px-5 py-2.5 rounded-full text-[11px] uppercase tracking-[0.18em] transition-all border ${
+          activeSpecialTab === t.id
+            ? 'bg-[#3B2A22] text-[#FDFBF9] border-[#3B2A22]'
+            : 'bg-[#F7F3EE] text-[#3B2A22] border-[#E6DCD1] hover:border-[#9E8E81]'
+        }">${t.label}</button>
+      `).join('');
+      tabsEl.querySelectorAll('button').forEach((b) => {
+        b.addEventListener('click', () => { activeSpecialTab = b.dataset.tab; renderSpecials(); });
+      });
+
+      const contentEl = document.getElementById('specials-content');
+      if (activeSpecialTab === 'tips') {
+        contentEl.innerHTML = `
+          <div class="grid md:grid-cols-3 gap-7">
+            <div class="bg-[#FDFBF9] p-7 rounded-2xl border border-[#E6DCD1]/70">
+              <span class="font-serif-elo text-3xl text-[#E6DCD1] block mb-3">01</span>
+              <h3 class="font-serif-elo text-2xl text-[#3B2A22] mb-2.5">Costanza e delicatezza nella skincare serale</h3>
+              <p class="text-sm text-[#3B2A22]/75 font-light leading-relaxed">Una detersione accurata ma rispettosa del film idrolipidico è il primo passo per permettere ai trattamenti professionali di esprimere al meglio il loro potenziale.</p>
+            </div>
+            <div class="bg-[#FDFBF9] p-7 rounded-2xl border border-[#E6DCD1]/70">
+              <span class="font-serif-elo text-3xl text-[#E6DCD1] block mb-3">02</span>
+              <h3 class="font-serif-elo text-2xl text-[#3B2A22] mb-2.5">Preparare la pelle prima dell’epilazione laser</h3>
+              <p class="text-sm text-[#3B2A22]/75 font-light leading-relaxed">Idratare regolarmente la pelle nei giorni che precedono la seduta e seguire le indicazioni fornite in consulenza aiuta a mantenere il massimo comfort durante il percorso.</p>
+            </div>
+            <div class="bg-[#FDFBF9] p-7 rounded-2xl border border-[#E6DCD1]/70">
+              <span class="font-serif-elo text-3xl text-[#E6DCD1] block mb-3">03</span>
+              <h3 class="font-serif-elo text-2xl text-[#3B2A22] mb-2.5">Cura quotidiana di ciglia e sopracciglia</h3>
+              <p class="text-sm text-[#3B2A22]/75 font-light leading-relaxed">Spazzolarle delicatamente ogni mattina e applicare prodotti nutrienti consigliati in cabina aiuta a prolungare l’effetto ordinato della laminazione.</p>
+            </div>
+          </div>`;
+      } else if (activeSpecialTab === 'prodotti') {
+        contentEl.innerHTML = `
+          <div class="grid md:grid-cols-2 gap-10 items-center">
+            <div>
+              <h3 class="font-serif-elo text-3xl sm:text-4xl text-[#3B2A22] mb-4">Prodotti Consigliati in Cabina</h3>
+              <p class="text-sm sm:text-base text-[#3B2A22]/80 font-light leading-relaxed mb-6">Per accompagnare e prolungare i benefici dei trattamenti svolti da Elo Beauty House, selezioniamo cosmetici domiciliari scelti in base alla stagione e alle reali necessità della tua pelle.</p>
+              <a href="${getWhatsAppLink('Ciao Elo Beauty House, vorrei un consiglio sui prodotti più adatti alla mia routine domiciliare.')}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-[#3B2A22] text-[#FDFBF9] text-xs uppercase tracking-[0.18em]">
+                Chiedi un consiglio in chat <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+              </a>
+            </div>
+            <div class="aspect-[16/10] rounded-2xl overflow-hidden bg-[#E6DCD1]">
+              <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=1000&q=80" alt="Selezione cosmetica" class="w-full h-full object-cover" />
+            </div>
+          </div>`;
+      } else if (activeSpecialTab === 'regali') {
+        contentEl.innerHTML = `
+          <div class="grid md:grid-cols-2 gap-10 items-center">
+            <div class="aspect-[16/10] rounded-2xl overflow-hidden bg-[#E6DCD1]">
+              <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=1000&q=80" alt="Buoni regalo" class="w-full h-full object-cover" />
+            </div>
+            <div>
+              <i data-lucide="gift" class="w-7 h-7 text-[#9E8E81] mb-4 stroke-[1.5]"></i>
+              <h3 class="font-serif-elo text-3xl sm:text-4xl text-[#3B2A22] mb-4">Buoni Regalo Elo</h3>
+              <p class="text-sm sm:text-base text-[#3B2A22]/80 font-light leading-relaxed mb-6">Regala un momento di cura autentica. I nostri buoni regalo sono personalizzabili con il trattamento o il percorso che preferisci e vengono confezionati con un’eleganza minimalista e raffinata.</p>
+              <a href="${getWhatsAppLink('Ciao Elo Beauty House, vorrei ricevere informazioni per preparare un buono regalo.')}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-[#3B2A22] text-[#FDFBF9] text-xs uppercase tracking-[0.18em]">
+                Richiedi un buono regalo <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+              </a>
+            </div>
+          </div>`;
+      } else {
+        contentEl.innerHTML = `
+          <div class="grid md:grid-cols-2 gap-10 items-center">
+            <div>
+              <i data-lucide="heart" class="w-7 h-7 text-[#9E8E81] mb-4 stroke-[1.5]"></i>
+              <h3 class="font-serif-elo text-3xl sm:text-4xl text-[#3B2A22] mb-4">Beauty Planner Spose</h3>
+              <p class="text-sm sm:text-base text-[#3B2A22]/80 font-light leading-relaxed mb-6">Accompagniamo le spose con un calendario dedicato nei mesi che precedono il matrimonio: preparazione della pelle, cura di mani e piedi e definizione dello sguardo per arrivare al grande giorno con serenità e naturalezza.</p>
+              <a href="${getWhatsAppLink('Ciao Elo Beauty House, vorrei informazioni sul percorso Beauty Planner Spose.')}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-[#3B2A22] text-[#FDFBF9] text-xs uppercase tracking-[0.18em]">
+                Prenota consulenza sposa <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+              </a>
+            </div>
+            <div class="aspect-[16/10] rounded-2xl overflow-hidden bg-[#E6DCD1]">
+              <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=1000&q=80" alt="Beauty Planner Spose" class="w-full h-full object-cover" />
+            </div>
+          </div>`;
+      }
+      lucide.createIcons();
+    }
+
+    // Gallery & Lightbox
+    const galleryGrid = document.getElementById('gallery-grid');
+    galleryGrid.innerHTML = GALLERY_IMAGES.map((img, idx) => `
+      <button data-idx="${idx}" class="gallery-btn group relative aspect-square rounded-2xl overflow-hidden bg-[#E6DCD1] text-left focus:outline-none">
+        <img src="${img.url}" alt="${img.caption}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+        <div class="absolute inset-0 bg-[#3B2A22]/0 group-hover:bg-[#3B2A22]/35 transition-colors duration-300 flex items-end p-4">
+          <span class="text-xs text-[#FDFBF9] opacity-0 group-hover:opacity-100 transition-opacity duration-300 font-light">${img.caption}</span>
+        </div>
+      </button>
+    `).join('');
+
+    const lightbox = document.getElementById('lightbox');
+    function openLightbox(idx) {
+      currentLightboxIndex = idx;
+      document.getElementById('lightbox-img').src = GALLERY_IMAGES[idx].url;
+      document.getElementById('lightbox-caption').textContent = GALLERY_IMAGES[idx].caption;
+      lightbox.classList.remove('hidden');
+      lightbox.classList.add('flex');
+    }
+    galleryGrid.querySelectorAll('.gallery-btn').forEach((btn) => {
+      btn.addEventListener('click', () => openLightbox(Number(btn.dataset.idx)));
+    });
+    document.getElementById('lightbox-close').addEventListener('click', () => { lightbox.classList.add('hidden'); lightbox.classList.remove('flex'); });
+    lightbox.addEventListener('click', (e) => { if (e.target === lightbox) { lightbox.classList.add('hidden'); lightbox.classList.remove('flex'); } });
+    document.getElementById('lightbox-prev').addEventListener('click', (e) => {
+      e.stopPropagation();
+      openLightbox((currentLightboxIndex - 1 + GALLERY_IMAGES.length) % GALLERY_IMAGES.length);
+    });
+    document.getElementById('lightbox-next').addEventListener('click', (e) => {
+      e.stopPropagation();
+      openLightbox((currentLightboxIndex + 1) % GALLERY_IMAGES.length);
+    });
+
+    // Avvio iniziale
+    renderTreatments();
+    renderQuiz();
+    renderSpecials();
+    lucide.createIcons();
+  </script>
+</body>
+</html>
