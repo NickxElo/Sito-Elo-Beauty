@@ -340,6 +340,11 @@ function renderQuiz() {
     `;
     container.querySelectorAll('.quiz-opt').forEach((btn) => {
       btn.addEventListener('click', () => {
+        // Questa risposta apre subito WhatsApp (il testo deve essere uguale a quello in QUIZ_RISPOSTE)
+        if (btn.dataset.val === 'Capire se il laser è adatto a me') {
+          window.open(getWhatsAppLink('Ciao Elo Beauty House, vorrei capire se l’epilazione laser è adatta a me.'), '_blank');
+          return;
+        }
         quizAnswers[quizStep] = btn.dataset.val;
         if (quizStep < QUIZ_STEPS.length - 1) quizStep++;
         else quizCompleted = true;
