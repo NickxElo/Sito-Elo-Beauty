@@ -6,7 +6,7 @@
 
 const DATI = {
   // Numero WhatsApp con 39 davanti, senza + e senza spazi. Es: "393331234567"
-  whatsapp: "3773708660",
+  whatsapp: "393773708660",
   telefono: "",          // come vuoi che si legga. Es: "333 123 4567"
   email: "elobeautyhouse@gmail.com",
   indirizzo: "Via Francesco Cilea 7A, Cervia",         // Es: "Via Roma 1, 00000 Città (XX)"
@@ -23,7 +23,7 @@ const DATI = {
   /* FOTO: carica i file nella cartella "foto" con ESATTAMENTE questi nomi.
      Finché una foto manca, il sito mostra un riquadro decorativo. */
   foto: {
-    hero: "foto/hero.jpg",
+    hero: "foto/fotohero.jpg",
     centro: "foto/centro.jpg",
     centro2: "foto/dettaglio.jpg",
     consuelo: "foto/consuelo.jpg",
@@ -36,7 +36,12 @@ const DATI = {
     "foto/galleria-3.jpg",
     "foto/galleria-4.jpg",
     "foto/galleria-5.jpg",
-    "foto/galleria-6.jpg"
+    "foto/galleria-6.jpg",
+    "foto/galleria-7.jpg",
+    "foto/galleria-8.jpg",
+    "foto/galleria-9.jpg",
+    "foto/galleria-10.jpg",
+    "foto/galleria-11.jpeg"
   ],
 
   /* RECENSIONI: inserisci solo recensioni vere, con il consenso della cliente.
