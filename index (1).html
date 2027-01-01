@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elo Beauty House | Centro estetico: laser, viso, corpo, ciglia</title>
+<meta name="description" content="Elo Beauty House, il centro estetico di Consuelo e Giada: epilazione laser, trattamenti viso e corpo, mani e piedi, ciglia e sopracciglia, dermopigmentazione.">
+<meta property="og:title" content="Elo Beauty House">
+<meta property="og:description" content="Il tempo che dedichi a te.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#3b2a22">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%233b2a22'/%3E%3Ctext x='32' y='43' font-family='serif' font-style='italic' font-size='34' text-anchor='middle' fill='%23f5eee4'%3EE%3C/text%3E%3C/svg%3E">
+<!-- Google Fonts: Cormorant Garamond + Plus Jakarta Sans -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="stile.css">
+</head>
+<body>
+
+<header class="header" id="header">
+  <a href="#top" class="logo">Elo <em>Beauty House</em></a>
+  <nav class="menu" id="menu" aria-label="Menu principale">
+    <a href="#centro">Il centro</a>
+    <a href="#trattamenti">Trattamenti</a>
+    <a href="#team">Consuelo e Giada</a>
+    <a href="#galleria">Galleria</a>
+
+    <a href="#regalo">Buoni regalo</a>
+    <a href="#contatti">Contatti</a>
+  </nav>
+  <a class="btn btn-small" data-wa="Ciao! Vorrei prenotare un appuntamento da Elo Beauty House.">Prenota</a>
+  <button class="burger" id="burger" aria-label="Apri il menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="hero-text">
+    <p class="eyebrow">Centro estetico</p>
+    <h1>Il tempo che<br>dedichi <em>a te</em></h1>
+    <p class="lead">Laser, viso, corpo e sguardo: in Elo Beauty House ogni percorso comincia ascoltando quello che desideri.</p>
+    <div class="actions">
+      <a class="btn" data-wa="Ciao! Vorrei prenotare un appuntamento da Elo Beauty House.">Prenota su WhatsApp</a>
+      <a class="link" href="#trattamenti">Scopri i trattamenti</a>
+    </div>
+  </div>
+  <figure class="ph arch hero-img" data-foto="hero" data-alt="Elo Beauty House"></figure>
+</section>
+
+<div class="ribbon" aria-hidden="true"><div>
+  <span>Laser</span><span>Viso</span><span>Corpo</span><span>Mani e piedi</span><span>Ciglia e sopracciglia</span><span>Dermopigmentazione</span>
+  <span>Laser</span><span>Viso</span><span>Corpo</span><span>Mani e piedi</span><span>Ciglia e sopracciglia</span><span>Dermopigmentazione</span>
+</div></div>
+
+<section class="section about" id="centro">
+  <div class="collage reveal">
+    <figure class="ph arch" data-foto="centro" data-alt="Gli ambienti del centro"></figure>
+    <figure class="ph round" data-foto="centro2" data-alt="Un dettaglio del centro"></figure>
+  </div>
+  <div class="reveal">
+    <p class="eyebrow">Il centro</p>
+    <h2>Una casa per la <em>tua bellezza</em></h2>
+    <p>Elo Beauty House è il centro guidato da Consuelo, con la collaborazione di Giada. Un luogo raccolto, dove prendersi il proprio tempo senza fretta.</p>
+    <p>Prima di ogni percorso parliamo insieme di abitudini, esigenze e aspettative, per proporti solo ciò che ha senso per te.</p>
+    <a class="link" href="#team">Conosci chi ti accoglie</a>
+  </div>
+</section>
+
+<section class="section sand" id="trattamenti">
+  <div class="heading reveal">
+    <p class="eyebrow">Trattamenti</p>
+    <h2>Scegli il tuo <em>rituale</em></h2>
+    <p>Tocca un trattamento per leggere la scheda e richiedere informazioni.</p>
+  </div>
+  <div class="tabs" id="tabs" role="group" aria-label="Filtra i trattamenti"></div>
+  <div class="cards" id="cards"></div>
+</section>
+
+<section class="section dark" id="servizi">
+  <div class="heading reveal">
+    <p class="eyebrow">Tecnologie e servizi</p>
+    <h2>Cura, metodo e <em>attenzione</em></h2>
+  </div>
+  <ol class="services">
+    <li class="reveal"><h3>Tecnologia laser</h3><p>Per l'epilazione, preceduta da un colloquio per valutare pelle, pelo e controindicazioni.</p></li>
+    <li class="reveal"><h3>Consulenza personale</h3><p>Un momento dedicato a capire da dove partire, prima di scegliere il trattamento.</p></li>
+    <li class="reveal"><h3>Percorsi su misura</h3><p>Appuntamenti organizzati nel tempo, da rivedere insieme passo dopo passo.</p></li>
+    <li class="reveal"><h3>Consigli per casa</h3><p>Indicazioni semplici per accompagnare il trattamento anche tra una visita e l'altra.</p></li>
+  </ol>
+</section>
+
+<section class="section" id="guida">
+  <div class="heading reveal">
+    <p class="eyebrow">Trova il tuo trattamento</p>
+    <h2>Da dove <em>cominciare?</em></h2>
+  </div>
+  <div class="quiz reveal" id="quiz" aria-live="polite"></div>
+</section>
+
+<section class="section sand" id="team">
+  <div class="heading reveal">
+    <p class="eyebrow">Le persone</p>
+    <h2>Consuelo <em>e</em> Giada</h2>
+  </div>
+  <div class="team">
+    <article class="reveal">
+      <figure class="ph arch" data-foto="consuelo" data-alt="Consuelo"></figure>
+      <h3>Consuelo</h3><p class="role">Titolare</p>
+      <p>Guida il centro e segue le clienti nella scelta del percorso più adatto.</p>
+    </article>
+    <article class="reveal">
+      <figure class="ph arch" data-foto="giada" data-alt="Giada"></figure>
+      <h3>Giada</h3><p class="role">Collaboratrice</p>
+      <p>Affianca Consuelo, con la stessa attenzione per i dettagli e per il tuo comfort.</p>
+    </article>
+  </div>
+</section>
+
+<section class="section philosophy">
+  <p class="eyebrow reveal">La nostra filosofia</p>
+  <blockquote class="reveal">La bellezza non ha bisogno di fretta. Ha bisogno di <em>ascolto</em>, costanza e mani attente.</blockquote>
+  <div class="steps">
+    <div class="reveal"><span>I</span><h3>Ascolto</h3><p>Ci racconti cosa desideri e come ti prendi cura di te.</p></div>
+    <div class="reveal"><span>II</span><h3>Proposta</h3><p>Ti spieghiamo con chiarezza il trattamento, i tempi e le precauzioni.</p></div>
+    <div class="reveal"><span>III</span><h3>Cura</h3><p>Ti dedichiamo il tempo necessario, e ti seguiamo anche dopo.</p></div>
+  </div>
+</section>
+
+<section class="section sand" id="galleria">
+  <div class="heading reveal">
+    <p class="eyebrow">Galleria</p>
+    <h2>Dentro la <em>House</em></h2>
+  </div>
+  <div class="gallery" id="gallery"></div>
+</section>
+
+<section class="section" id="tips">
+  <div class="heading reveal">
+    <p class="eyebrow">Beauty tips</p>
+    <h2>Piccole attenzioni <em>quotidiane</em></h2>
+  </div>
+  <div class="tips reveal">
+    <details><summary>Prima dell'epilazione laser</summary><p>Evita ceretta e pinzette nelle settimane precedenti ed evita l'esposizione al sole. I tempi esatti e le eventuali controindicazioni si definiscono in consulenza.</p></details>
+    <details><summary>La pelle del viso ogni giorno</summary><p>Detergi mattina e sera, idrata e usa una protezione solare adatta al tuo tipo di pelle, anche in città.</p></details>
+    <details><summary>Far durare la manicure</summary><p>Indossa i guanti per le pulizie e nutri le cuticole con un olio. Non strappare lo smalto: fallo rimuovere in modo corretto.</p></details>
+    <details><summary>Dopo ciglia e sopracciglia</summary><p>Segui le indicazioni ricevute in centro su acqua, vapore e prodotti oleosi, ed evita di strofinare gli occhi.</p></details>
+  </div>
+</section>
+
+<section class="section sand" id="prodotti" hidden>
+  <div class="heading"><p class="eyebrow">Prodotti consigliati</p><h2>Da portare <em>a casa</em></h2></div>
+  <div class="products" id="products"></div>
+</section>
+
+<section class="section spose" id="spose" hidden>
+  <div class="reveal">
+    <p class="eyebrow">Beauty planner spose</p>
+    <h2>Verso il <em>grande giorno</em></h2>
+    <p>Un calendario indicativo, da adattare insieme a te.</p>
+    <label for="data-nozze">Data del matrimonio (facoltativa)</label>
+    <input type="date" id="data-nozze">
+    <a class="btn" id="btn-sposa">Richiedi la consulenza sposa</a>
+  </div>
+  <ol class="timeline reveal">
+    <li><strong>6 mesi prima</strong><span>Consulenza e programmazione di laser e trattamenti corpo.</span></li>
+    <li><strong>3 mesi prima</strong><span>Percorso viso e prova di laminazione o extension.</span></li>
+    <li><strong>1 mese prima</strong><span>Sopracciglia e definizione degli ultimi appuntamenti.</span></li>
+    <li><strong>La settimana stessa</strong><span>Manicure, pedicure e ciglia.</span></li>
+  </ol>
+</section>
+
+<section class="section dark gift" id="regalo">
+  <div class="reveal">
+    <p class="eyebrow">Buoni regalo</p>
+    <h2>Regala un momento <em>per sé</em></h2>
+    <p>Compila i campi: si apre WhatsApp con la richiesta già scritta. Importo e modalità si concordano con il centro.</p>
+  </div>
+  <form id="gift-form" class="reveal">
+    <label>Per chi è il regalo<input name="per" required autocomplete="off"></label>
+    <label>Da parte di<input name="da" required autocomplete="name"></label>
+    <label>Idea di regalo<select name="idea">
+      <option>Un trattamento viso</option><option>Un trattamento corpo</option><option>Manicure e pedicure</option><option>Ciglia e sopracciglia</option><option>Un importo a scelta</option>
+    </select></label>
+    <button class="btn btn-light" type="submit">Richiedi il buono</button>
+  </form>
+</section>
+
+<section class="section" id="recensioni">
+  <div class="heading reveal">
+    <p class="eyebrow">Recensioni</p>
+    <h2>Le parole di <em>chi ci sceglie</em></h2>
+  </div>
+  <div class="reviews" id="reviews"></div>
+</section>
+
+<section class="section final">
+  <div class="reveal">
+    <h2>Il prossimo appuntamento è <em>con te</em></h2>
+    <p>Scrivici: troveremo insieme il momento giusto.</p>
+    <a class="btn" data-wa="Ciao! Vorrei prenotare un appuntamento da Elo Beauty House.">Prenota su WhatsApp</a>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer" id="contatti">
+  <div><p class="logo">Elo <em>Beauty House</em></p><p>Centro estetico di Consuelo, con la collaborazione di Giada.</p></div>
+  <div><h3>Contatti</h3><ul id="contacts"></ul></div>
+  <div><h3>Orari</h3><ul id="hours"></ul></div>
+  <div><h3>Seguici</h3><ul id="social"></ul></div>
+  <p class="legal">© <span id="year"></span> Elo Beauty House<span id="vat"></span></p>
+</footer>
+
+<a class="wa-float" data-wa="Ciao! Vorrei qualche informazione." aria-label="Scrivici su WhatsApp">
+  <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.3A8.5 8.5 0 1 1 8 19.3z"/><path d="M9 8c-1 1 0 3.500 2 5.500s4.500 3 5.500 2l.3-1.3-2.300-1.100-.9 1c-1.500-.500-3-2-3.600-3.500l1-.9L9.900 7.500z"/></svg>
+</a>
+
+<dialog id="sheet" class="sheet">
+  <button class="close" aria-label="Chiudi">×</button>
+  <figure class="ph" id="sheet-img"></figure>
+  <div class="sheet-body">
+    <p class="eyebrow" id="sheet-cat"></p>
+    <h2 id="sheet-title"></h2>
+    <p id="sheet-text"></p>
+    <h3>Benefici</h3>
+    <ul id="sheet-list"></ul>
+    <a class="btn" id="sheet-btn">Richiedi informazioni o prenota</a>
+  </div>
+</dialog>
+
+<dialog id="lightbox" class="lightbox">
+  <button class="close" aria-label="Chiudi">×</button>
+  <button class="nav prev" aria-label="Foto precedente">‹</button>
+  <figure class="ph" id="lb-img"></figure>
+  <button class="nav next" aria-label="Foto successiva">›</button>
+</dialog>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script src="dati.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
