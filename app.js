@@ -179,8 +179,7 @@ lightbox.addEventListener("keydown", e => {
 if (DATI.recensioni.length) {
   DATI.recensioni.forEach(r => $("#reviews").append(el("figure", { class: "review" }, el("blockquote", {}, r.testo), el("figcaption", {}, r.nome))));
 } else {
-  const a = el("a", { class: "link", href: "#" }, "Lasciaci la tua opinione");
-  a.onclick = e => { e.preventDefault(); apriWhatsApp("Ciao! Vorrei lasciare la mia recensione su Elo Beauty House:"); };
+  const a = el("a", { class: "link", href: "https://g.page/r/CQp1ZlDOPbeDEBM/review", target: "_blank", rel: "noopener" }, "Lasciaci la tua opinione");
   $("#reviews").append(el("div", { class: "review empty" }, el("p", {}, "Sei stata da noi? Raccontaci la tua esperienza."), a));
 }
 if (DATI.prodotti.length) {
