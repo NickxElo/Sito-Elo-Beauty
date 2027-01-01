@@ -176,12 +176,9 @@ lightbox.addEventListener("keydown", e => {
 });
 
 /* Recensioni e prodotti */
-if (DATI.recensioni.length) {
-  DATI.recensioni.forEach(r => $("#reviews").append(el("figure", { class: "review" }, el("blockquote", {}, r.testo), el("figcaption", {}, r.nome))));
-} else {
-  const a = el("a", { class: "link", href: "https://g.page/r/CQp1ZlDOPbeDEBM/review", target: "_blank", rel: "noopener" }, "Lasciaci la tua opinione");
-  $("#reviews").append(el("div", { class: "review empty" }, el("p", {}, "Sei stata da noi? Raccontaci la tua esperienza."), a));
-}
+DATI.recensioni.forEach(r => $("#reviews").append(el("figure", { class: "review" }, el("blockquote", {}, r.testo), el("figcaption", {}, r.nome))));
+const linkGoogle = el("a", { class: "link", href: "https://g.page/r/CQp1ZlDOPbeDEBM/review", target: "_blank", rel: "noopener" }, "Lasciaci la tua opinione");
+$("#reviews").append(el("div", { class: "review empty" }, el("p", {}, "Sei stata da noi? Raccontaci la tua esperienza."), linkGoogle));
 if (DATI.prodotti.length) {
   $("#prodotti").hidden = false;
   DATI.prodotti.forEach(p => $("#products").append(el("article", {}, el("h3", {}, p.nome), el("p", {}, p.descrizione))));
