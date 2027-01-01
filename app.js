@@ -108,7 +108,7 @@ const QUIZ_STEPS = [
       { label: 'Ciglia e Sopracciglia', value: 'CIGLIA E SOPRACCIGLIA', icon: 'eye' },
       { label: 'Mani & Piedi', value: 'MANI E PIEDI', icon: 'feather' },
       { label: 'Epilazione Laser', value: 'LASER', icon: 'sparkles' },
-      { label: 'Definizione dei Lineamenti', value: 'DERMOPIGMENTAZIONE', icon: 'compass' }
+      { label: 'Dermopigmentazione', value: 'DERMOPIGMENTAZIONE', icon: 'compass' }
     ]
   },
   {
@@ -135,7 +135,7 @@ const QUIZ_RISPOSTE = {
   'LASER': ['Epilazione viso', 'Epilazione gambe, inguine o ascelle', 'Epilazione schiena, petto o braccia', 'Check-up e consulenza dedicata'],
   'VISO': ['Antiage', 'Idratazione e Luminosità', 'Acne', 'Consulenza e analisi della pelle'],
   'CORPO': ['Relax con un massaggio', 'Peeling e Nutrimento', 'Cellulite e Ritenzione', 'Check-up e consulenza dedicata'],
-  'CIGLIA E SOPRACCIGLIA': ['Laminazione ciglia metodo coreano', 'Laminazione sopracciglia metodo coreano', 'Ciglia più lunghe e folte', 'Dermopigmentazione'],
+  'CIGLIA E SOPRACCIGLIA': ['Laminazione ciglia metodo coreano', 'Laminazione sopracciglia metodo coreano', 'Extension ciglia', 'Consulenza dedicata'],
   'MANI E PIEDI': ['Manicure', 'Pedicure', 'Entrambe', 'Nutrire la pelle'],
   'DERMOPIGMENTAZIONE': ['Sopracciglia', 'Labbra', 'Occhi', 'Vorrei un consiglio']
 };
