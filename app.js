@@ -140,6 +140,16 @@ const QUIZ_RISPOSTE = {
   'DERMOPIGMENTAZIONE': ['Sopracciglia', 'Labbra', 'Occhi', 'Vorrei un consiglio']
 };
 
+// TERZA domanda: testo e risposte per ogni scelta fatta nella prima
+const QUIZ_TERZA = {
+  'LASER': { domanda: 'Hai già fatto il laser?', risposte: ['È la prima volta', 'L’ho già fatto altrove', 'Vorrei un percorso completo', 'Vorrei prima una consulenza'] },
+  'VISO': { domanda: 'Come preferisci iniziare?', risposte: ['Un trattamento singolo', 'Un percorso nel tempo', 'Vorrei prima una consulenza'] },
+  'CORPO': { domanda: 'Come preferisci iniziare?', risposte: ['Un trattamento singolo', 'Un percorso nel tempo', 'Vorrei prima una consulenza'] },
+  'CIGLIA E SOPRACCIGLIA': { domanda: 'Che effetto preferisci?', risposte: ['Molto naturale', 'Definito', 'Intenso', 'Vorrei un consiglio'] },
+  'MANI E PIEDI': { domanda: 'Che stile preferisci?', risposte: ['Naturale', 'Colore', 'Decorazioni', 'Vorrei un consiglio'] },
+  'DERMOPIGMENTAZIONE': { domanda: 'Hai già un trucco permanente?', risposte: ['No, è la prima volta', 'Sì, vorrei un ritocco', 'Vorrei prima una consulenza'] }
+};
+
 const SPECIALS_TABS = [
   { id: 'tips', label: 'Beauty Tips' },
   { id: 'prodotti', label: 'Prodotti Consigliati' },
@@ -315,6 +325,8 @@ function renderQuiz() {
   if (!quizCompleted) {
     const step = quizStep === 1
       ? { question: 'Cosa ti interessa di più?', options: QUIZ_RISPOSTE[quizAnswers[0]].map((r) => ({ label: r, value: r })) }
+      : quizStep === 2
+      ? { question: QUIZ_TERZA[quizAnswers[0]].domanda, options: QUIZ_TERZA[quizAnswers[0]].risposte.map((r) => ({ label: r, value: r })) }
       : QUIZ_STEPS[quizStep];
     const pct = Math.round(((quizStep + 1) / QUIZ_STEPS.length) * 100);
     container.innerHTML = `
